@@ -124,3 +124,15 @@ body.s-mis .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#
 .s-news .cat{color:#1f4687;background:#e2eafa}
 .s-mis .cat{color:#5a2a86;background:#efe4f8}
 .card.s-uc,.card.s-news,.card.s-mis{border-top-color:var(--teal)}
+/* --- two more series, 7 Dec 2026: security = graphite, day-to-day life = warm brown --- */
+.s-sec{--navy:#23262b;--deep:#15171a;--teal:#4b5560;--link:#3a4450;--mint:#d2d6db}
+.s-life{--navy:#3d2412;--deep:#2a180c;--teal:#8a5a2b;--link:#7a4a1f;--mint:#a9c96a}
+body.s-sec header{background:rgba(21,23,26,.94)}
+body.s-life header{background:rgba(42,24,12,.94)}
+body.s-sec .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#3a3f47)}
+body.s-life .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#5c3418)}
+.s-sec .figure img,.s-sec .thumb{filter:grayscale(1) brightness(1.1)}
+.s-life .figure img,.s-life .thumb{filter:hue-rotate(40deg)}
+.s-sec .cat{color:#2f363f;background:#e6e9ed}
+.s-life .cat{color:#6b3f17;background:#f5e8d8}
+.card.s-sec,.card.s-life{border-top-color:var(--teal)}
