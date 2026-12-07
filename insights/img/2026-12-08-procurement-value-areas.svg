@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Where procurement leaders see the most value from generative AI</title>
+<desc id="d">Four bars from interviews with 50 European chief procurement officers: contract analysis and summaries 69%, sourcing and market intelligence 61%, requests for quotations and proposals 55%, assisted negotiation 35%. Source: EFESO, 2026 CPO Annual Pulse Report.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">Most value where the work is text</text>
+<text x="80" y="241" fill="#eadfd3" font-size="24">Contract analysis and summaries</text>
+<rect x="580" y="206" width="540" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="580" y="206" width="500" height="52" rx="10" fill="#d9b36c"/>
+<text x="1066" y="243" fill="#2a0c16" font-size="30" font-weight="700" text-anchor="end">69%</text>
+<text x="80" y="325" fill="#eadfd3" font-size="24">Sourcing and market intelligence</text>
+<rect x="580" y="290" width="540" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="580" y="290" width="442" height="52" rx="10" fill="#d9b36c"/>
+<text x="1008" y="327" fill="#2a0c16" font-size="30" font-weight="700" text-anchor="end">61%</text>
+<text x="80" y="409" fill="#eadfd3" font-size="24">Requests for quotations and proposals</text>
+<rect x="580" y="374" width="540" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="580" y="374" width="398" height="52" rx="10" fill="#d9b36c"/>
+<text x="964" y="411" fill="#2a0c16" font-size="30" font-weight="700" text-anchor="end">55%</text>
+<text x="80" y="493" fill="#eadfd3" font-size="24">Assisted negotiation</text>
+<rect x="580" y="458" width="540" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="580" y="458" width="253" height="52" rx="10" fill="#c98a9a"/>
+<text x="819" y="495" fill="#2a0c16" font-size="30" font-weight="700" text-anchor="end">35%</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Share of 50 European chief procurement officers naming each area, November to December 2025.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Source: EFESO Management Consultants, 2026 CPO Annual Pulse Report.</text>
+</svg>
