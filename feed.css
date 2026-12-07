@@ -1,0 +1,11 @@
+rss{display:block;font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:32px 20px;color:#231a1c;background:#fff}
+channel{display:block}
+channel::before{content:"This is the article feed of MALI Consults. It is made for news-reader apps: copy the address of this page into your reader, and new articles arrive there by themselves. To read the articles now, go to maliconsults.com/publications.html";display:block;background:#f8f4ee;border-left:4px solid #8c2f45;padding:14px 16px;margin-bottom:26px;font:15px/1.5 Arial,sans-serif}
+channel>title{display:block;font-size:28px;font-weight:700;color:#3d1220}
+channel>link,language,guid,[rel=self]{display:none}
+channel>description{display:block;color:#6b5d60;margin:6px 0 20px;font:16px Arial,sans-serif}
+item{display:block;border-top:1px solid #e7dfd6;padding:16px 0}
+item>title{display:block;font-size:19px;font-weight:700;color:#3d1220}
+item>link{display:block;font:13px Arial,sans-serif;color:#7a2238;overflow-wrap:anywhere;margin:4px 0}
+item>pubDate,item>category{display:inline-block;font:12px Arial,sans-serif;color:#6b5d60;margin-right:12px;text-transform:uppercase}
+item>description{display:block;font:15px/1.5 Arial,sans-serif;margin-top:6px}
