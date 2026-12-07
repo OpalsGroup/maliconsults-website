@@ -47,19 +47,23 @@ h3.step{font-size:17px;color:var(--navy);margin:0 0 10px}
 
 <section id="book">
   <div class="wrap">
-    <p class="note">Available Sunday to Thursday, 6:00 pm to 10:00 pm, and Friday and Saturday, 8:00 am to 8:00 pm, Riyadh time. Each time below is also shown in your local time.</p>
+    <p class="note">Advisory services: AI use-case discovery and prioritisation · AI strategy and roadmap · AI governance and readiness · Executive briefings and workshops.</p>
+    <p class="small" style="margin:-16px 0 26px">Available Sunday to Thursday, 6:00 pm to 10:00 pm, and Friday and Saturday, 8:00 am to 8:00 pm, Riyadh time.</p>
     <h3 class="step">1. Choose a day</h3>
     <div class="days" id="days"></div>
     <h3 class="step">2. Choose a time</h3>
+    <p class="small" id="tzn" style="margin:-4px 0 10px"></p>
     <div class="slots" id="slots"></div>
     <h3 class="step">3. Your details</h3>
-    <label class="field"><span>Your name</span><input id="bn" autocomplete="name"></label>
-    <label class="field"><span>Organisation</span><input id="bo" autocomplete="organization"></label>
-    <label class="field"><span>What would you like to discuss?</span><textarea id="bt" rows="3"></textarea></label>
+    <label class="field"><span>Your name</span><input id="bn" autocomplete="name" required></label>
+    <label class="field"><span>Organisation</span><input id="bo" autocomplete="organization" required></label>
+    <label class="field"><span>Your email address</span><input id="be" type="email" autocomplete="email" required></label>
+    <label class="field"><span>What would you like to discuss?</span><textarea id="bt" rows="3" required></textarea></label>
     <button class="go" id="go" type="button" disabled>Request this time by email</button>
-    <p class="small" id="msg" aria-live="polite" style="margin-top:12px">This opens your own email app with the request filled in. Nothing is stored on this website.</p>
+    <p class="small" id="msg" aria-live="polite" style="margin-top:12px">All fields are required. This opens your own email app with the request filled in. Nothing is stored on this website.</p>
   </div>
 </section>
+</main>
 
 <script>
 (function(){
@@ -68,7 +72,8 @@ var days=document.getElementById('days'),slots=document.getElementById('slots'),
 function p(n){return (n<10?'0':'')+n}
 function t12(h,m){return ((h+11)%12+1)+':'+p(m)+(h<12?' am':' pm')}
 function pick(box,b){[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed',x===b)})}
-function ready(){go.disabled=!(day&&slot)}
+function filled(){return ['bn','bo','be','bt'].every(function(id){return document.getElementById(id).value.trim()})&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(document.getElementById('be').value.trim())}
+function ready(){go.disabled=!(day&&slot&&filled())}
 function showSlots(){
   slots.innerHTML='';slot=null;ready();
   var wd=new Date(Date.UTC(day.y,day.m,day.d)).getUTCDay(),from=wd<=4?36:16,to=wd<=4?44:40;
@@ -77,12 +82,13 @@ function showSlots(){
     if(u<Date.now()+D)continue;
     var b=document.createElement('button');b.type='button';
     var loc=new Date(u).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
-    b.innerHTML=t12(Math.floor(i/2),(i%2)*30)+' Riyadh<small>'+loc+' your time</small>';
+    b.innerHTML=loc;
     (function(b,u,i){b.addEventListener('click',function(){slot={u:u,i:i};pick(slots,b);ready()})})(b,u,i);
     slots.appendChild(b);
   }
   if(!slots.children.length)slots.innerHTML='<p class="small">No times left on this day. Please choose another day.</p>';
 }
+document.getElementById('tzn').textContent='Times are shown in your local time ('+(Intl.DateTimeFormat().resolvedOptions().timeZone||'your device time zone')+').';
 var now=new Date(Date.now()+OFF);
 for(var k=1;k<=21;k++){
   var r=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+k));
@@ -91,12 +97,13 @@ for(var k=1;k<=21;k++){
   (function(b,r){b.addEventListener('click',function(){day={y:r.getUTCFullYear(),m:r.getUTCMonth(),d:r.getUTCDate(),label:b.textContent+' '+r.getUTCFullYear()};pick(days,b);showSlots()})})(b,r);
   days.appendChild(b);
 }
-['bn','bo','bt'].forEach(function(id){document.getElementById(id).addEventListener('input',ready)});
+['bn','bo','be','bt'].forEach(function(id){document.getElementById(id).addEventListener('input',ready)});
 go.addEventListener('click',function(){
   var loc=new Date(slot.u).toLocaleString([], {weekday:'short',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
   var e=encodeURIComponent,NL='\n';
-  var body='Consultation request (30 minutes)'+NL+NL+'Day: '+day.label+NL+'Time: '+t12(Math.floor(slot.i/2),(slot.i%2)*30)+' Riyadh time (UTC+3)'+NL+'My local time: '+loc+NL+NL+'Name: '+document.getElementById('bn').value+NL+'Organisation: '+document.getElementById('bo').value+NL+NL+'Topic: '+document.getElementById('bt').value+NL;
+  var body='Consultation request (30 minutes)'+NL+NL+'Day: '+day.label+NL+'Time: '+t12(Math.floor(slot.i/2),(slot.i%2)*30)+' Riyadh time (UTC+3)'+NL+'My local time: '+loc+NL+NL+'Name: '+document.getElementById('bn').value+NL+'Organisation: '+document.getElementById('bo').value+NL+'Email: '+document.getElementById('be').value+NL+NL+'Topic: '+document.getElementById('bt').value+NL;
   location.href='mailto:contact@maliconsults.com?subject='+e('Consultation request: '+day.label+', '+t12(Math.floor(slot.i/2),(slot.i%2)*30)+' Riyadh time')+'&body='+e(body);
+  if(!filled()){document.getElementById('msg').textContent='Please fill in all four fields with a valid email address, and choose a day and a time.';return}
   document.getElementById('msg').textContent='Your email app should now be open with the request. Send that email to complete the request. The time is confirmed only when you receive a reply.';
 });
 })();
