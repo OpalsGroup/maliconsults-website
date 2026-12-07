@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Moffatt v. Air Canada: the numbers</title>
+<desc id="d">Three bars in Canadian dollars. The customer paid 1,630.36 for two flights. The bereavement fares would have cost 979.48. The tribunal awarded the difference, 650.88. With interest and fees the total ordered was 812.02.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">A small sum. A clear principle.</text>
+<text x="80" y="222" fill="#eadfd3" font-size="24">What he paid for two flights</text>
+<rect x="80" y="234" width="1040" height="50" rx="10" fill="#d9b36c"/>
+<text x="1104" y="269" fill="#2a0c16" font-size="28" font-weight="700" text-anchor="end">CAD 1,630.36</text>
+<text x="80" y="326" fill="#eadfd3" font-size="24">What the bereavement fares would have cost</text>
+<rect x="80" y="338" width="624" height="50" rx="10" fill="#c98a9a"/>
+<text x="688" y="373" fill="#2a0c16" font-size="28" font-weight="700" text-anchor="end">CAD 979.48</text>
+<text x="80" y="430" fill="#eadfd3" font-size="24">Damages awarded (the difference)</text>
+<rect x="80" y="442" width="415" height="50" rx="10" fill="#ffffff"/>
+<text x="479" y="477" fill="#2a0c16" font-size="28" font-weight="700" text-anchor="end">CAD 650.88</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">With interest (36.14) and tribunal fees (125.00), the airline was ordered to pay CAD 812.02 in total.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Source: Moffatt v. Air Canada, 2024 BCCRT 149, British Columbia Civil Resolution Tribunal, 14 February 2024.</text>
+</svg>

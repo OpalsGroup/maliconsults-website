@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">EU dates for AI: what applies when</title>
+<desc id="d">Timeline. 2 August 2026: AI Act transparency rules apply. 2 December 2026: older generative AI systems must mark their output and two new prohibitions apply. 9 December 2026: the new Product Liability Directive covers software and AI. 2 December 2027: high-risk rules for listed uses. 2 August 2028: high-risk rules for AI in regulated products.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">Europe’s AI dates: what applies when</text>
+<path d="M110 330H1090" stroke="#d9b36c" stroke-width="4" stroke-opacity=".6"/>
+<circle cx="110" cy="330" r="11" fill="#3d1220" stroke="#d9b36c" stroke-width="3"/>
+<text x="110" y="278" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">2 Aug 2026</text>
+<text x="110" y="386" fill="#eadfd3" font-size="19" text-anchor="middle">Transparency</text>
+<text x="110" y="412" fill="#eadfd3" font-size="19" text-anchor="middle">rules apply</text>
+<circle cx="355" cy="330" r="16" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<text x="355" y="278" fill="#d9b36c" font-size="24" font-weight="700" text-anchor="middle">2 Dec 2026</text>
+<text x="355" y="386" fill="#eadfd3" font-size="19" text-anchor="middle">Older systems must</text>
+<text x="355" y="412" fill="#eadfd3" font-size="19" text-anchor="middle">mark output; 2 new bans</text>
+<circle cx="600" cy="330" r="16" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<text x="600" y="278" fill="#d9b36c" font-size="24" font-weight="700" text-anchor="middle">9 Dec 2026</text>
+<text x="600" y="386" fill="#eadfd3" font-size="19" text-anchor="middle">Product liability</text>
+<text x="600" y="412" fill="#eadfd3" font-size="19" text-anchor="middle">covers software and AI</text>
+<circle cx="845" cy="330" r="11" fill="#3d1220" stroke="#d9b36c" stroke-width="3"/>
+<text x="845" y="278" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">2 Dec 2027</text>
+<text x="845" y="386" fill="#eadfd3" font-size="19" text-anchor="middle">High-risk rules:</text>
+<text x="845" y="412" fill="#eadfd3" font-size="19" text-anchor="middle">listed uses</text>
+<circle cx="1090" cy="330" r="11" fill="#3d1220" stroke="#d9b36c" stroke-width="3"/>
+<text x="1090" y="278" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">2 Aug 2028</text>
+<text x="1090" y="386" fill="#eadfd3" font-size="19" text-anchor="middle">High-risk rules:</text>
+<text x="1090" y="412" fill="#eadfd3" font-size="19" text-anchor="middle">regulated products</text>
+<text x="477" y="470" fill="#d9b36c" font-size="22" font-weight="700" text-anchor="middle">THIS MONTH</text>
+<path d="M330 444H624" stroke="#d9b36c" stroke-width="3"/>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Sources: European Commission (AI Act Service Desk; Article 50 questions and answers);</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">EUR-Lex summary of Directive (EU) 2024/2853.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Three defences that did not work</title>
+<desc id="d">Diagram. Defence one: the chatbot is separate from us. Answer: the chatbot is part of the company website. Defence two: the right answer was elsewhere on our site. Answer: customers need not check one page against another. Defence three: everyone knows AI makes mistakes. Answer: many users trust computer answers.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">Three defences that did not work</text>
+<rect x="80" y="200" width="500" height="92" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<text x="104" y="254" fill="#fff" font-size="22" font-weight="700">“The chatbot is separate from us.”</text>
+<path d="M596 246h40m-14-14 14 14-14 14" fill="none" stroke="#d9b36c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="656" y="200" width="464" height="92" rx="14" fill="#d9b36c"/>
+<text x="680" y="240" fill="#2a0c16" font-size="22" font-weight="600">The chatbot is part of the</text>
+<text x="680" y="268" fill="#2a0c16" font-size="22" font-weight="600">company’s own website.</text>
+<rect x="80" y="312" width="500" height="92" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<text x="104" y="366" fill="#fff" font-size="22" font-weight="700">“The right answer was elsewhere.”</text>
+<path d="M596 358h40m-14-14 14 14-14 14" fill="none" stroke="#d9b36c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="656" y="312" width="464" height="92" rx="14" fill="#d9b36c"/>
+<text x="680" y="352" fill="#2a0c16" font-size="22" font-weight="600">Customers need not check one</text>
+<text x="680" y="380" fill="#2a0c16" font-size="22" font-weight="600">page against another.</text>
+<rect x="80" y="424" width="500" height="92" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<text x="104" y="478" fill="#fff" font-size="22" font-weight="700">“Everyone knows AI makes mistakes.”</text>
+<path d="M596 470h40m-14-14 14 14-14 14" fill="none" stroke="#d9b36c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="656" y="424" width="464" height="92" rx="14" fill="#d9b36c"/>
+<text x="680" y="464" fill="#2a0c16" font-size="22" font-weight="600">Many users trust answers that</text>
+<text x="680" y="492" fill="#2a0c16" font-size="22" font-weight="600">come from a computer.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Rows 1 and 2: Moffatt v. Air Canada (Canada, 2024). Row 3: Higher Regional Court of Hamm (Germany, 2026).</text>
+</svg>

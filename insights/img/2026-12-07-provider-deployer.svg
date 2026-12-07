@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">AI Act Article 50: who must do what</title>
+<desc id="d">Two columns. Providers: tell people they are dealing with AI; mark generated content so software can detect it. Deployers: disclose deepfakes in a way people can see or hear; label AI-written text on matters of public interest unless a person reviewed it and holds editorial responsibility.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">Transparency: who must do what</text>
+<rect x="80" y="196" width="510" height="330" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="112" y="244" fill="#d9b36c" font-size="28" font-weight="700">Providers</text>
+<text x="112" y="274" fill="#c9b8ae" font-size="19">those who place an AI system on the market</text>
+<circle cx="122" cy="330" r="6" fill="#d9b36c"/>
+<text x="144" y="338" fill="#fff" font-size="24">Tell people they are</text>
+<text x="144" y="368" fill="#fff" font-size="24">dealing with AI</text>
+<circle cx="122" cy="426" r="6" fill="#d9b36c"/>
+<text x="144" y="434" fill="#fff" font-size="24">Mark generated content</text>
+<text x="144" y="464" fill="#fff" font-size="24">so software can detect it</text>
+<rect x="610" y="196" width="510" height="330" rx="16" fill="#d9b36c"/>
+<text x="642" y="244" fill="#2a0c16" font-size="28" font-weight="700">Deployers</text>
+<text x="642" y="274" fill="#3d1220" font-size="19">organisations that use AI in their work</text>
+<circle cx="652" cy="330" r="6" fill="#2a0c16"/>
+<text x="674" y="338" fill="#2a0c16" font-size="24" font-weight="600">Disclose deepfakes</text>
+<text x="674" y="368" fill="#2a0c16" font-size="24" font-weight="600">in a way people can see or hear</text>
+<circle cx="652" cy="426" r="6" fill="#2a0c16"/>
+<text x="674" y="434" fill="#2a0c16" font-size="24" font-weight="600">Label AI-written public-interest</text>
+<text x="674" y="464" fill="#2a0c16" font-size="24" font-weight="600">text, unless a person reviewed it</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">A simplified view of Article 50 of the EU AI Act. Source: European Commission.</text>
+</svg>
