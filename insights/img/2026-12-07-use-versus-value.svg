@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Use is common. Results are not.</title>
+<desc id="d">Two bars. 88% of organisations used AI in 2025, according to the Stanford AI Index 2026. 37% of survey respondents say AI has contributed anything to operating profit, according to the McKinsey global survey 2026.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2233"/><stop offset=".6" stop-color="#14324a"/><stop offset="1" stop-color="#1b4a5e"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="112" fill="#7fd6c2" font-size="24" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="182" fill="#fff" font-size="58" font-weight="700">Use is common. Results are not.</text>
+<text x="80" y="270" fill="#dbe6ee" font-size="26">Organisations using AI (2025)</text>
+<rect x="80" y="288" width="1040" height="64" rx="12" fill="#ffffff" fill-opacity=".1"/>
+<rect x="80" y="288" width="915" height="64" rx="12" fill="#7fd6c2"/>
+<text x="975" y="333" fill="#0d2233" font-size="38" font-weight="700" text-anchor="end">88%</text>
+<text x="80" y="420" fill="#dbe6ee" font-size="26">Respondents who say AI added anything to operating profit (2026)</text>
+<rect x="80" y="438" width="1040" height="64" rx="12" fill="#ffffff" fill-opacity=".1"/>
+<rect x="80" y="438" width="385" height="64" rx="12" fill="#f5b942"/>
+<text x="445" y="483" fill="#0d2233" font-size="38" font-weight="700" text-anchor="end">37%</text>
+<text x="80" y="566" fill="#9fb3c2" font-size="20">Two different surveys. Sources: Stanford AI Index 2026 (top); McKinsey, The state of AI in 2026 (bottom).</text>
+</svg>
