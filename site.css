@@ -15,7 +15,7 @@ nav a[aria-current="page"]{color:#fff;font-weight:600}
 .hero{background:var(--navy);color:#fff;padding:72px 0 84px}
 .hero h1{font-size:44px;line-height:1.15;margin:0 0 16px;max-width:720px}
 .hero p{font-size:19px;max-width:640px;margin:0;color:#eadfd3}
-.hero .eyebrow{font-size:13px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--mint);margin:0 0 14px}
+.hero .eyebrow{font-size:17px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--mint);margin:0 0 14px}
 .hero.article{padding:56px 0 60px}
 .hero.article h1{font-size:38px;max-width:780px}
 .hero.article p{max-width:720px}
