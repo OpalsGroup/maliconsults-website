@@ -136,3 +136,5 @@ body.s-life .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,
 .s-sec .cat{color:#2f363f;background:#e6e9ed}
 .s-life .cat{color:#6b3f17;background:#f5e8d8}
 .card.s-sec,.card.s-life{border-top-color:var(--teal)}
+.topics{font-size:15px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin-top:30px}
+.topics b{color:var(--navy)}
