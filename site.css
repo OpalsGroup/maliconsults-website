@@ -138,3 +138,15 @@ body.s-life .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,
 .card.s-sec,.card.s-life{border-top-color:var(--teal)}
 .topics{font-size:15px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px;margin-top:30px}
 .topics b{color:var(--navy)}
+.cta{margin-top:34px;padding:24px 26px;border-radius:14px;background:var(--navy);color:#fff}
+.cta h3{margin:0 0 6px;font-size:21px;color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.86)}
+.cta p + p{margin-top:16px}
+.cta a.go{display:inline-block;padding:11px 20px;border-radius:999px;background:var(--mint);color:var(--deep);font-weight:700;text-decoration:none}
+.cta a.go:hover{filter:brightness(1.08)}
+h3.rn{margin:34px 0 10px;font-size:19px;color:var(--navy)}
+ul.readnext{list-style:none;margin:0!important;padding:0!important}
+.readnext li{padding:14px 0;border-top:1px solid var(--line)}
+.readnext span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+.readnext a{font-family:Georgia,serif;font-size:18px;font-weight:700;color:var(--link);text-decoration:none}
+.readnext a:hover{text-decoration:underline}
