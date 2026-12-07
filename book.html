@@ -82,7 +82,8 @@ function showSlots(){
     if(u<Date.now()+D)continue;
     var b=document.createElement('button');b.type='button';
     var loc=new Date(u).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
-    b.innerHTML=loc;
+    var loc2=new Date(u+1800000).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
+    b.innerHTML=loc+' – '+loc2;
     (function(b,u,i){b.addEventListener('click',function(){slot={u:u,i:i};pick(slots,b);ready()})})(b,u,i);
     slots.appendChild(b);
   }
