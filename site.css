@@ -107,3 +107,20 @@ h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif}
 .mark{border-radius:6px;border:1px solid var(--mint)}
 .mark i{border:0;width:auto;height:auto;border-radius:0;font-style:normal;font-weight:700;font-size:16px;line-height:1;color:var(--mint);font-family:Georgia,serif}
 .mark i::before{content:"M"}
+/* --- series themes, 7 Dec 2026: risks = burgundy (default), use cases = green, news = blue, misconceptions = purple --- */
+.s-uc{--navy:#123222;--deep:#0c2418;--teal:#2e7d5b;--link:#1f6a4a;--mint:#7cc4e8}
+.s-news{--navy:#13264a;--deep:#0b1a30;--teal:#3b5fb0;--link:#2c4f9c;--mint:#c9a8f5}
+.s-mis{--navy:#2a1848;--deep:#1c1030;--teal:#7a3fa8;--link:#6a3596;--mint:#ff9ec4}
+body.s-uc header{background:rgba(12,36,24,.94)}
+body.s-news header{background:rgba(11,26,48,.94)}
+body.s-mis header{background:rgba(28,16,48,.94)}
+body.s-uc .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#1c4a30)}
+body.s-news .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#1f3a6e)}
+body.s-mis .hero{background:linear-gradient(160deg,var(--deep),var(--navy) 60%,#46256e)}
+.s-uc .figure img,.s-uc .thumb{filter:hue-rotate(150deg)}
+.s-news .figure img,.s-news .thumb{filter:hue-rotate(230deg)}
+.s-mis .figure img,.s-mis .thumb{filter:hue-rotate(-80deg)}
+.s-uc .cat{color:#14573c;background:#e0f1e8}
+.s-news .cat{color:#1f4687;background:#e2eafa}
+.s-mis .cat{color:#5a2a86;background:#efe4f8}
+.card.s-uc,.card.s-news,.card.s-mis{border-top-color:var(--teal)}
