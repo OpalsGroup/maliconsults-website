@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Generative AI in procurement: most teams are still testing</title>
+<desc id="d">Four bars from interviews with 50 European chief procurement officers: 40% in early exploration, 35% running pilots, 20% partly deployed, 5% widely adopted. Source: EFESO, 2026 CPO Annual Pulse Report.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">In procurement, most are still testing</text>
+<text x="80" y="246" fill="#eadfd3" font-size="26">Early exploration</text>
+<rect x="330" y="210" width="790" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="330" y="210" width="680" height="52" rx="10" fill="#d9b36c"/>
+<text x="1026" y="247" fill="#fff" font-size="32" font-weight="700">40%</text>
+<text x="80" y="330" fill="#eadfd3" font-size="26">Running pilots</text>
+<rect x="330" y="294" width="790" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="330" y="294" width="595" height="52" rx="10" fill="#d9b36c"/>
+<text x="941" y="331" fill="#fff" font-size="32" font-weight="700">35%</text>
+<text x="80" y="414" fill="#eadfd3" font-size="26">Partly deployed</text>
+<rect x="330" y="378" width="790" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="330" y="378" width="340" height="52" rx="10" fill="#c98a9a"/>
+<text x="686" y="415" fill="#fff" font-size="32" font-weight="700">20%</text>
+<text x="80" y="498" fill="#eadfd3" font-size="26">Widely adopted</text>
+<rect x="330" y="462" width="790" height="52" rx="10" fill="#ffffff" fill-opacity=".08"/>
+<rect x="330" y="462" width="85" height="52" rx="10" fill="#ffffff"/>
+<text x="431" y="499" fill="#fff" font-size="32" font-weight="700">5%</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Interviews with 50 chief procurement officers in Europe, November to December 2025.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Source: EFESO Management Consultants, 2026 CPO Annual Pulse Report.</text>
+</svg>
