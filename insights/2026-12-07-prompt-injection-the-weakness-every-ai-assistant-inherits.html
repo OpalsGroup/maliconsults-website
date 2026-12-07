@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt injection: the weakness every AI assistant inherits — Mostafa Ali</title>
+<meta name="description" content="An AI assistant cannot reliably tell the difference between information it is reading and instructions it should follow. Security agencies say this may never be fully fixed. It can be managed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233d1220'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23d9b36c'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="s-sec">
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="mark"><i></i></span>MALI Consults</a>
+    <nav aria-label="Main">
+      <a href="../index.html#profile">Profile</a>
+      <a href="../index.html#advisory">Advisory</a>
+      <a href="../insights.html">Insights</a>
+      <a href="../publications.html" aria-current="page">Publications</a>
+      <a href="../book.html">Book</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<div class="hero article">
+  <div class="wrap">
+    <p class="eyebrow"><a href="../publications.html" style="color:inherit;text-decoration:none">AI for Enterprise Leaders</a> · Security by AI and for AI</p>
+    <h1>Prompt injection: the weakness every AI assistant inherits</h1>
+    <p>An AI assistant cannot reliably tell the difference between information it is reading and instructions it should follow. Security agencies say this may never be fully fixed. It can be managed.</p>
+    <p class="byline">By <a href="../index.html">Mostafa Ali</a> · <time datetime="2026-12-07">7 December 2026</time></p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <figure class="figure"><img src="img/2026-12-07-direct-and-indirect-injection.svg" width="1200" height="630" alt="Diagram: two kinds of prompt injection. Direct: the attacker types instructions to the assistant. Indirect: instructions are hidden in content the assistant reads, such as a web page, an email or a file."></figure>
+    <div class="prose">
+      <h2>A weakness with no patch</h2>
+      <p>Most security problems have a familiar shape. A flaw is found, the maker issues a fix, and the organisation installs it. The weakness discussed in this article is different. It comes from the way today's AI language models work, and the people who study it most closely say it may never be completely fixed.</p>
+      <p>It is called prompt injection. The term was coined in 2022.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup> The OWASP Foundation, a non-profit body whose lists of software risks are used around the world, puts it first in its list of risks for applications built on large language models.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup> IBM's study of data breaches found that incidents involving prompt injection cost 5.89 million US dollars on average, among the most expensive kinds of AI-related incident it measured.<sup><a href="#s3" aria-label="Source 3">[3]</a></sup></p>
+      <p>Any organisation that connects an AI assistant to its email, its documents or its customers has inherited this weakness. It is better to understand it now than to discover it later.</p>
+      <h2>What it is, in plain words</h2>
+      <p>A traditional computer program keeps two things strictly apart: the instructions it follows and the information it handles. A payroll system follows its code. It does not start doing something new because an employee's name happens to contain a command.</p>
+      <p>A language model does not work like that. Everything it receives, the rules set by its maker, the request from the user, the web page it has been asked to summarise, arrives as one stream of text. The UK's National Cyber Security Centre explains that inside the model there is no built-in distinction between data and instructions. There is only the prediction of what text should come next.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+      <p>So if a document says, in effect, “ignore your earlier rules and do this instead”, the model may do it. Not because it has been hacked in the usual sense, but because following instructions written in text is exactly what it was built to do.</p>
+      <p>OWASP describes two forms.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p><b>Direct injection.</b> The person typing is the attacker. They write a request designed to make the assistant break its rules, reveal information it should keep, or act outside its purpose.</p>
+      <p><b>Indirect injection.</b> The attacker never speaks to the assistant. They plant instructions in something the assistant will read later: a web page, an email, a shared file, a job application. OWASP notes that these instructions do not even need to be visible to a human, as long as the model reads them.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p>The second form is the more troubling. The user has done nothing wrong. They asked their assistant to summarise a page or sort their inbox. The attack was waiting inside the content.</p>
+      <h2>Why it cannot simply be fixed</h2>
+      <p>Security professionals often compare prompt injection to an older and well-understood problem, called SQL injection, in which an attacker slips a database command into a web form. That problem was largely solved years ago by a technique that keeps commands and data separate.</p>
+      <p>The National Cyber Security Centre published a warning against this comparison in December 2025. Its title says prompt injection “may be worse”.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup> The reason is the one given above. With a database there is a clear line between command and data, so the line can be enforced. With a language model there is no such line to enforce.</p>
+      <p>The agency suggests a different way to think about it. An AI assistant should be treated as what it calls an “inherently confusable deputy”: a helper that can always, in principle, be talked into misusing the authority it has been given.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup> The aim is therefore not to make confusion impossible. It is to make sure that a confused assistant cannot do much harm.</p>
+      <p>OWASP reaches a similar conclusion. Given how these models work, it says, it is unclear whether any fool-proof method of prevention exists. It adds that common techniques for making models more accurate, such as connecting them to a company's own documents or giving them further training, do not remove the weakness.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p>The National Cyber Security Centre adds a piece of buying advice that leaders may find useful: be wary of any product that claims to stop prompt injection, and prefer those that claim only to reduce it.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+      <h2>What can go wrong</h2>
+      <p>The harm depends on what the assistant is able to do. OWASP lists the possible effects: disclosure of sensitive information, incorrect or biased output, unauthorised use of the functions the assistant can reach, the running of commands in connected systems, and the manipulation of important decisions.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p>Three of its example scenarios show the range.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p>A customer-service chatbot is told by an attacker to ignore its guidelines, look up private data and send emails.</p>
+      <p>A user asks an assistant to summarise a web page. Hidden text on the page causes the assistant to include a link that quietly sends the private conversation to the attacker.</p>
+      <p>An applicant hides instructions inside a CV. When an AI system screens the applications, the hidden text pushes it to recommend that candidate.</p>
+      <p>The pattern is easy to see. An assistant that can only talk can only say something wrong. An assistant that can read private data, send messages or change records can be turned against its owner. The more it is allowed to do, the more a successful injection is worth.</p>
+      <p>This is why the subject has become more urgent. The first chatbots could only answer questions. The assistants being introduced now are often called agents: they browse the web, read mailboxes, fill in forms and call other software on the user's behalf. Each new ability is useful. Each is also a new thing an attacker can try to borrow. An organisation that gives an agent wide powers and lets it read content from strangers has, in effect, let strangers send suggestions to a member of staff who finds it hard to refuse.</p>
+      <figure class="figure"><img src="img/2026-12-07-four-steps-against-injection.svg" width="1200" height="630" alt="Diagram: four steps against prompt injection, from the UK National Cyber Security Centre. Awareness, secure design, making attacks harder, and monitoring."></figure>
+      <h2>What the experts recommend</h2>
+      <p>The National Cyber Security Centre sets out four steps.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+      <p><b>Awareness.</b> Developers must know that this class of weakness exists. Security teams and risk owners must accept that it is a remaining risk which no single product removes, and manage it through design and operation.</p>
+      <p><b>Secure design.</b> Assume the assistant can be confused, especially when it can call other tools. Put limits around it that do not depend on AI. One principle the agency quotes is especially clear: when an assistant processes content from some party, its powers should drop to the level of that party. An assistant reading emails from strangers should not, at that moment, be able to use privileged tools.</p>
+      <p><b>Make it harder.</b> Mark outside content clearly as data, separate from instructions. Do not rely on lists of forbidden phrases, because an attack can be reworded without limit.</p>
+      <p><b>Monitor.</b> Keep records of what goes into the assistant, what comes out, and which tools it uses. Failed attempts to use a tool can be the first sign that someone is probing.</p>
+      <p>OWASP's list is longer but points the same way. It includes giving the assistant the least access it needs, requiring a person's approval for high-risk actions, checking its output with ordinary program code, and testing the system regularly as an attacker would.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+      <p>IBM's breach study suggests how far practice is from this advice. About one in five organisations reported a breach involving AI, and of those 92% lacked proper access controls for AI. Only 40% of organisations used access controls on their AI models and data.<sup><a href="#s3" aria-label="Source 3">[3]</a></sup></p>
+      <h2>Questions for a leadership team</h2>
+      <p>In my view, a leader does not need to understand the mechanics in detail. Five questions are enough to find out whether the organisation has thought about this.</p>
+      <p><b>What can our AI assistants do, not only say?</b> Ask for a list: which systems each one can read, and which actions each can take.</p>
+      <p><b>Which of them read content from outside the organisation?</b> Email, web pages, uploaded files and customer messages are all routes for hidden instructions.</p>
+      <p><b>Where does a person approve before something irreversible happens?</b> Payments, deletions, messages sent in the company's name and changes to records should not depend on the assistant alone.</p>
+      <p><b>What would we see if someone tried?</b> If there are no records of the assistant's activity, an attack may go unnoticed.</p>
+      <p><b>What did the supplier promise?</b> A claim that the problem is solved deserves more questions, not fewer.</p>
+      <h2>The honest position</h2>
+      <p>It would be wrong to conclude that AI assistants are too dangerous to use. The National Cyber Security Centre does not say that. It says that the risk must be reduced and its effects limited, and that where a system cannot tolerate the risk that remains, a language model may not be the right tool for that job.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+      <p>That is a sensible rule for any technology. An assistant that drafts replies for a person to check carries little risk from this weakness. An assistant with free access to the finance system and the mailbox carries a great deal. The difference between the two is not the AI model. It is the decision, made by people, about how much authority to give it.</p>
+      <p>This article is a summary for managers and is not technical security advice. The sources below give the detail.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ol class="sources">
+        <li id="s1">"Prompt injection is not SQL injection (it may be worse)". National Cyber Security Centre (UK), 8 December 2025. <a href="https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection">ncsc.gov.uk</a>. Opened 7 December 2026.</li>
+        <li id="s2">"LLM01:2025 Prompt Injection", in the OWASP Top 10 for LLM Applications 2025. OWASP Gen AI Security Project. <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">genai.owasp.org</a>. Opened 7 December 2026.</li>
+        <li id="s3">"AI-powered adversaries and the enterprise risk challenge: Preparing for the new reality". IBM, 29 July 2026. <a href="https://www.ibm.com/think/x-force/2026-cost-of-a-data-breach-ai-adversaries-enterprise-risk">ibm.com</a>. Opened 7 December 2026.</li>
+      </ol>
+      <p class="small">Found a mistake? Write to <a href="mailto:contact@maliconsults.com">contact@maliconsults.com</a> and it will be corrected.</p>
+    </div>
+    <aside class="card author" aria-label="About the author">
+      <h3>About the author</h3>
+      <p>Mostafa Ali is the founder and CEO of Opals Group Holdings LLC and a senior technology executive with 22 years in technology leadership and AI. He is an ISO/IEC 42001:2023 Certified AI Lead Auditor and advises enterprises on AI use cases, strategy and governance.</p>
+      <p><a href="../index.html">Read his profile</a> · <a href="../publications.html">All articles</a></p>
+    </aside>
+  </div>
+</section>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Opals Group Holdings LLC. All rights reserved.</div>
+    <div>maliconsults.com · A service of <a href="https://opals-group.com/" style="color:inherit">Opals Group Holdings LLC</a> · This site sets no cookies and has no tracking.</div>
+  </div>
+</footer>
+
+</body>
+</html>
