@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">AI prepares, a person decides</title>
+<desc id="d">Diagram with two columns. AI prepares: reads and summarises contracts, researches suppliers and markets, drafts tender documents, flags unusual patterns. A person decides: chooses the supplier, agrees the terms, approves exceptions. The author's view.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="156" fill="#fff" font-size="50" font-weight="700" font-family="Georgia,serif">AI prepares. A person decides.</text>
+<rect x="80" y="200" width="500" height="330" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="112" y="250" fill="#d9b36c" font-size="28" font-weight="700">AI prepares</text>
+<circle cx="122" cy="302" r="6" fill="#d9b36c"/>
+<text x="144" y="310" fill="#fff" font-size="25">Reads and summarises contracts</text>
+<circle cx="122" cy="358" r="6" fill="#d9b36c"/>
+<text x="144" y="366" fill="#fff" font-size="25">Researches suppliers and markets</text>
+<circle cx="122" cy="414" r="6" fill="#d9b36c"/>
+<text x="144" y="422" fill="#fff" font-size="25">Drafts tender documents</text>
+<circle cx="122" cy="470" r="6" fill="#d9b36c"/>
+<text x="144" y="478" fill="#fff" font-size="25">Flags unusual patterns</text>
+<path d="M600 365h44m-16-16 16 16-16 16" fill="none" stroke="#d9b36c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="664" y="200" width="456" height="330" rx="16" fill="#d9b36c"/>
+<text x="696" y="250" fill="#2a0c16" font-size="28" font-weight="700">A person decides</text>
+<circle cx="706" cy="302" r="6" fill="#2a0c16"/>
+<text x="728" y="310" fill="#2a0c16" font-size="25" font-weight="600">Chooses the supplier</text>
+<circle cx="706" cy="358" r="6" fill="#2a0c16"/>
+<text x="728" y="366" fill="#2a0c16" font-size="25" font-weight="600">Agrees the terms</text>
+<circle cx="706" cy="414" r="6" fill="#2a0c16"/>
+<text x="728" y="422" fill="#2a0c16" font-size="25" font-weight="600">Approves exceptions</text>
+<text x="696" y="496" fill="#3d1220" font-size="20">and a record is kept of who decided</text>
+<text x="80" y="590" fill="#c9b8ae" font-size="20">The author's view, based on the sources listed in the article.</text>
+</svg>
