@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Where security teams use AI agents</title>
+<desc id="d">Two bars. More than 50 percent of breached organisations use AI agents for threat detection and containment. Only 18 percent use them for vulnerability management. Source: IBM, 2026.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Used to react. Rarely used to prevent.</text>
+<text x="80" y="220" fill="#eadfd3" font-size="23">AI agents used to detect and contain threats</text>
+<rect x="80" y="232" width="716" height="109" rx="10" fill="#d9b36c"/>
+<text x="812" y="296" fill="#fff" font-size="28" font-weight="700">more than 50%</text>
+<text x="80" y="385" fill="#eadfd3" font-size="23">AI agents used to manage vulnerabilities</text>
+<rect x="80" y="397" width="258" height="109" rx="10" fill="#c98a9a"/>
+<text x="354" y="461" fill="#fff" font-size="28" font-weight="700">18%</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Share of breached organisations in the study. Source: IBM, Cost of a Data Breach Report 2026.</text>
+</svg>

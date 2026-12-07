@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Good habits for using an AI assistant</title>
+<desc id="d">Six tiles: give context; ask for options; ask it to question you; check facts that matter; keep private details out; decide for yourself.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Six habits that pay off</text>
+<rect x="80" y="196" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="120" cy="238" r="18" fill="#d9b36c"/>
+<text x="120" y="245" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="152" y="246" fill="#fff" font-size="23" font-weight="700">Give context</text>
+<text x="104" y="284" fill="#eadfd3" font-size="19">Say who you are, what you</text>
+<text x="104" y="310" fill="#eadfd3" font-size="19">need and for whom</text>
+<rect x="433" y="196" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="473" cy="238" r="18" fill="#d9b36c"/>
+<text x="473" y="245" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">2</text>
+<text x="505" y="246" fill="#fff" font-size="23" font-weight="700">Ask for options</text>
+<text x="457" y="284" fill="#eadfd3" font-size="19">Three versions teach you</text>
+<text x="457" y="310" fill="#eadfd3" font-size="19">more than one</text>
+<rect x="786" y="196" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="826" cy="238" r="18" fill="#d9b36c"/>
+<text x="826" y="245" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">3</text>
+<text x="858" y="246" fill="#fff" font-size="23" font-weight="700">Let it ask you</text>
+<text x="810" y="284" fill="#eadfd3" font-size="19">“What do you need to know</text>
+<text x="810" y="310" fill="#eadfd3" font-size="19">to do this well?”</text>
+<rect x="80" y="371" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="120" cy="413" r="18" fill="#d9b36c"/>
+<text x="120" y="420" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">4</text>
+<text x="152" y="421" fill="#fff" font-size="23" font-weight="700">Check what matters</text>
+<text x="104" y="459" fill="#eadfd3" font-size="19">Verify names, numbers,</text>
+<text x="104" y="485" fill="#eadfd3" font-size="19">dates and quotations</text>
+<rect x="433" y="371" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="473" cy="413" r="18" fill="#d9b36c"/>
+<text x="473" y="420" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">5</text>
+<text x="505" y="421" fill="#fff" font-size="23" font-weight="700">Keep secrets out</text>
+<text x="457" y="459" fill="#eadfd3" font-size="19">No passwords, card numbers</text>
+<text x="457" y="485" fill="#eadfd3" font-size="19">or other people’s data</text>
+<rect x="786" y="371" width="333" height="155" rx="14" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".45"/>
+<circle cx="826" cy="413" r="18" fill="#d9b36c"/>
+<text x="826" y="420" fill="#2a0c16" font-size="20" font-weight="700" text-anchor="middle">6</text>
+<text x="858" y="421" fill="#fff" font-size="23" font-weight="700">You decide</text>
+<text x="810" y="459" fill="#eadfd3" font-size="19">Use it to think better,</text>
+<text x="810" y="485" fill="#eadfd3" font-size="19">not to think for you</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">The author’s view.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Two kinds of prompt injection</title>
+<desc id="d">Two columns. Direct: the attacker types the instruction to the assistant; aims to override its rules; easier to see. Indirect: the instruction is hidden in content the assistant reads, such as a web page, an email or a file; the user may never see it.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Two ways in</text>
+<rect x="80" y="196" width="510" height="330" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="112" y="244" fill="#d9b36c" font-size="28" font-weight="700">Direct</text>
+<text x="112" y="274" fill="#c9b8ae" font-size="19">the attacker talks to the assistant</text>
+<circle cx="122" cy="318" r="6" fill="#d9b36c"/>
+<text x="144" y="326" fill="#fff" font-size="23">Types instructions in the chat box</text>
+<circle cx="122" cy="391" r="6" fill="#d9b36c"/>
+<text x="144" y="399" fill="#fff" font-size="23">Tries to override its rules</text>
+<circle cx="122" cy="464" r="6" fill="#d9b36c"/>
+<text x="144" y="472" fill="#fff" font-size="23">Easier to notice</text>
+<rect x="610" y="196" width="510" height="330" rx="16" fill="#d9b36c"/>
+<text x="642" y="244" fill="#2a0c16" font-size="28" font-weight="700">Indirect</text>
+<text x="642" y="274" fill="#3d1220" font-size="19">the attack hides in what it reads</text>
+<circle cx="652" cy="318" r="6" fill="#2a0c16"/>
+<text x="674" y="326" fill="#2a0c16" font-size="23" font-weight="600">A web page, an email or a file</text>
+<circle cx="652" cy="391" r="6" fill="#2a0c16"/>
+<text x="674" y="399" fill="#2a0c16" font-size="23" font-weight="600">Text a person may never see</text>
+<circle cx="652" cy="464" r="6" fill="#2a0c16"/>
+<text x="674" y="472" fill="#2a0c16" font-size="23" font-weight="600">The user did nothing wrong</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Based on the OWASP Top 10 for LLM Applications 2025, entry LLM01.</text>
+</svg>

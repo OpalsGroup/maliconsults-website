@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Average cost of a data breach, 2026</title>
+<desc id="d">Three bars in US dollars. Global average cost of a data breach: 4.99 million. Average cost of an AI-enabled breach: about 6 million. Saving for organisations that use AI and automation extensively in security, compared with those using none: 1.93 million. Source: IBM and Ponemon Institute, Cost of a Data Breach Report 2026.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">AI raises the cost. AI also cuts it.</text>
+<text x="80" y="220" fill="#eadfd3" font-size="23">Average cost of a data breach</text>
+<rect x="80" y="232" width="499" height="54" rx="10" fill="#d9b36c"/>
+<text x="595" y="269" fill="#fff" font-size="28" font-weight="700">USD 4.99 million</text>
+<text x="80" y="330" fill="#eadfd3" font-size="23">Average cost when the attack used AI</text>
+<rect x="80" y="342" width="600" height="54" rx="10" fill="#c98a9a"/>
+<text x="696" y="379" fill="#fff" font-size="28" font-weight="700">about USD 6 million</text>
+<text x="80" y="440" fill="#eadfd3" font-size="23">Saved by wide use of AI and automation in security</text>
+<rect x="80" y="452" width="193" height="54" rx="10" fill="#d9b36c"/>
+<text x="289" y="489" fill="#fff" font-size="28" font-weight="700">USD 1.93 million</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Study of 602 organisations that had a breach between March 2025 and February 2026.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Source: IBM and Ponemon Institute, Cost of a Data Breach Report 2026.</text>
+</svg>

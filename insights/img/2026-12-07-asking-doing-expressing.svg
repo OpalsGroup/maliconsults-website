@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">How people use ChatGPT: asking, doing, expressing</title>
+<desc id="d">Three bars. Asking: 49 percent of messages. Doing: 40 percent. Expressing: 11 percent. Source: OpenAI and NBER Working Paper 34255, 2025.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Mostly asking, often doing</text>
+<text x="80" y="220" fill="#eadfd3" font-size="23">Asking: advice and information</text>
+<rect x="80" y="232" width="726" height="54" rx="10" fill="#d9b36c"/>
+<text x="822" y="269" fill="#fff" font-size="28" font-weight="700">49%</text>
+<text x="80" y="330" fill="#eadfd3" font-size="23">Doing: getting a task done, such as a draft</text>
+<rect x="80" y="342" width="593" height="54" rx="10" fill="#d9b36c"/>
+<text x="689" y="379" fill="#fff" font-size="28" font-weight="700">40%</text>
+<text x="80" y="440" fill="#eadfd3" font-size="23">Expressing: reflection and play</text>
+<rect x="80" y="452" width="163" height="54" rx="10" fill="#c98a9a"/>
+<text x="259" y="489" fill="#fff" font-size="28" font-weight="700">11%</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Share of messages on consumer ChatGPT plans, from a study of 1.5 million conversations.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Source: OpenAI and NBER Working Paper 34255, September 2025.</text>
+</svg>
