@@ -150,3 +150,8 @@ ul.readnext{list-style:none;margin:0!important;padding:0!important}
 .readnext span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
 .readnext a{font-family:Georgia,serif;font-size:18px;font-weight:700;color:var(--link);text-decoration:none}
 .readnext a:hover{text-decoration:underline}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.filter[hidden]{display:none}
+.filter button{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filter button:hover{border-color:var(--teal)}
+.filter button.on{background:var(--navy);border-color:var(--navy);color:#fff}
