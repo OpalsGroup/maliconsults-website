@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">From 2023 to the European date in 2027</title>
+<desc id="d">Timeline. September 2023: DIFC Regulation 10. December 2023: ISO/IEC 42001 published. September 2024: Qatar Central Bank AI guideline. May 2025: Oman AI policy. July 2025: Bahrain National AI Policy. February 2026: UAE Central Bank guidance note. June 2026: UAE AI and Data Authority. July 2026: Saudi AI risk management framework. 2 December 2027: European high-risk obligations begin to apply, according to legal summaries.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">From 2023 to the European date in 2027</text>
+<line x1="90" y1="372" x2="1110" y2="372" stroke="#d9b36c" stroke-width="3"/>
+<circle cx="110" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="110" y1="360" x2="110" y2="318" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="110" y="236" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Sep 2023</text>
+<text x="110" y="264" text-anchor="middle" fill="#fff" font-size="19">DIFC</text>
+<text x="110" y="288" text-anchor="middle" fill="#fff" font-size="19">Regulation 10</text>
+<circle cx="232" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="232" y1="384" x2="232" y2="426" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="232" y="452" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Dec 2023</text>
+<text x="232" y="480" text-anchor="middle" fill="#fff" font-size="19">ISO/IEC</text>
+<text x="232" y="504" text-anchor="middle" fill="#fff" font-size="19">42001</text>
+<circle cx="354" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="354" y1="360" x2="354" y2="318" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="354" y="236" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Sep 2024</text>
+<text x="354" y="264" text-anchor="middle" fill="#fff" font-size="19">Qatar bank</text>
+<text x="354" y="288" text-anchor="middle" fill="#fff" font-size="19">guideline</text>
+<circle cx="476" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="476" y1="384" x2="476" y2="426" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="476" y="452" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">May 2025</text>
+<text x="476" y="480" text-anchor="middle" fill="#fff" font-size="19">Oman</text>
+<text x="476" y="504" text-anchor="middle" fill="#fff" font-size="19">AI policy</text>
+<circle cx="598" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="598" y1="360" x2="598" y2="318" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="598" y="236" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Jul 2025</text>
+<text x="598" y="264" text-anchor="middle" fill="#fff" font-size="19">Bahrain</text>
+<text x="598" y="288" text-anchor="middle" fill="#fff" font-size="19">AI policy</text>
+<circle cx="720" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="720" y1="384" x2="720" y2="426" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="720" y="452" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Feb 2026</text>
+<text x="720" y="480" text-anchor="middle" fill="#fff" font-size="19">UAE bank</text>
+<text x="720" y="504" text-anchor="middle" fill="#fff" font-size="19">guidance</text>
+<circle cx="842" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="842" y1="360" x2="842" y2="318" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="842" y="236" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Jun 2026</text>
+<text x="842" y="264" text-anchor="middle" fill="#fff" font-size="19">UAE AI</text>
+<text x="842" y="288" text-anchor="middle" fill="#fff" font-size="19">authority</text>
+<circle cx="964" cy="372" r="9" fill="#d9b36c" stroke="#d9b36c" stroke-width="3"/>
+<line x1="964" y1="384" x2="964" y2="426" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="964" y="452" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Jul 2026</text>
+<text x="964" y="480" text-anchor="middle" fill="#fff" font-size="19">Saudi risk</text>
+<text x="964" y="504" text-anchor="middle" fill="#fff" font-size="19">framework</text>
+<circle cx="1086" cy="372" r="12" fill="#fff" stroke="#d9b36c" stroke-width="3"/>
+<line x1="1086" y1="360" x2="1086" y2="318" stroke="#d9b36c" stroke-opacity=".6"/>
+<text x="1086" y="236" text-anchor="middle" fill="#d9b36c" font-size="20" font-weight="700">Dec 2027</text>
+<text x="1086" y="264" text-anchor="middle" fill="#fff" font-size="19">EU high-risk</text>
+<text x="1086" y="288" text-anchor="middle" fill="#fff" font-size="19">date</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">The December 2027 date comes from legal summaries of Regulation (EU) 2026/1744.</text>
+</svg>

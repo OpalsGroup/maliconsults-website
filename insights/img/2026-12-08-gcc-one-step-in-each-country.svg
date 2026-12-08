@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">One recent step in each GCC country</title>
+<desc id="d">Six tiles, one per country. Saudi Arabia: national AI risk management framework, July 2026. UAE: Artificial Intelligence and Data Authority approved, June 2026. Qatar: central bank AI guideline, September 2024. Bahrain: National AI Policy, July 2025. Oman: policy for safe and ethical AI, May 2025. Kuwait: National AI Strategy 2025 to 2028.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">One recent step in each GCC country</text>
+<rect x="80" y="196" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="104" y="238" fill="#d9b36c" font-size="26" font-weight="700">Saudi Arabia</text>
+<text x="104" y="274" fill="#fff" font-size="22">National AI risk</text>
+<text x="104" y="302" fill="#fff" font-size="22">management framework</text>
+<text x="104" y="336" fill="#c9b8ae" font-size="19">July 2026</text>
+<rect x="432" y="196" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="456" y="238" fill="#d9b36c" font-size="26" font-weight="700">UAE</text>
+<text x="456" y="274" fill="#fff" font-size="22">AI and Data Authority</text>
+<text x="456" y="302" fill="#fff" font-size="22">approved by the Cabinet</text>
+<text x="456" y="336" fill="#c9b8ae" font-size="19">June 2026</text>
+<rect x="784" y="196" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="808" y="238" fill="#d9b36c" font-size="26" font-weight="700">Qatar</text>
+<text x="808" y="274" fill="#fff" font-size="22">Central bank</text>
+<text x="808" y="302" fill="#fff" font-size="22">AI guideline</text>
+<text x="808" y="336" fill="#c9b8ae" font-size="19">September 2024</text>
+<rect x="80" y="372" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="104" y="414" fill="#d9b36c" font-size="26" font-weight="700">Bahrain</text>
+<text x="104" y="450" fill="#fff" font-size="22">National AI Policy</text>
+<text x="104" y="512" fill="#c9b8ae" font-size="19">July 2025</text>
+<rect x="432" y="372" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="456" y="414" fill="#d9b36c" font-size="26" font-weight="700">Oman</text>
+<text x="456" y="450" fill="#fff" font-size="22">Policy for safe and</text>
+<text x="456" y="478" fill="#fff" font-size="22">ethical use of AI</text>
+<text x="456" y="512" fill="#c9b8ae" font-size="19">May 2025</text>
+<rect x="784" y="372" width="336" height="160" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="808" y="414" fill="#d9b36c" font-size="26" font-weight="700">Kuwait</text>
+<text x="808" y="450" fill="#fff" font-size="22">National AI Strategy</text>
+<text x="808" y="512" fill="#c9b8ae" font-size="19">2025 to 2028</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Sources and their strength are listed in the article. Not a complete list of rules.</text>
+</svg>

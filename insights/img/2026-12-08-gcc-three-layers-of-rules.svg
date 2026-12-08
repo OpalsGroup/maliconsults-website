@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Three layers of AI rules in the Gulf</title>
+<desc id="d">Three layers of rules. Layer one: laws that bind everyone, mainly personal data protection laws. Layer two: rules for a sector or a zone, from central banks and financial free zones. Layer three: national principles and frameworks, mostly voluntary.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Three layers of AI rules in the Gulf</text>
+<rect x="80" y="200" width="1040" height="104" rx="16" fill="#d9b36c"/>
+<text x="124" y="268" fill="#2a0c16" font-size="54" font-weight="700" font-family="Georgia,serif">1</text>
+<text x="190" y="246" fill="#2a0c16" font-size="28" font-weight="700">Laws that bind everyone</text>
+<text x="190" y="280" fill="#3d1220" font-size="21">Personal data protection laws, with rules on automated decisions</text>
+<rect x="80" y="320" width="1040" height="104" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="124" y="388" fill="#d9b36c" font-size="54" font-weight="700" font-family="Georgia,serif">2</text>
+<text x="190" y="366" fill="#fff" font-size="28" font-weight="700">Rules for a sector or a zone</text>
+<text x="190" y="400" fill="#c9b8ae" font-size="21">Central banks and financial free zones</text>
+<rect x="80" y="440" width="1040" height="104" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#d9b36c" stroke-opacity=".5"/>
+<text x="124" y="508" fill="#d9b36c" font-size="54" font-weight="700" font-family="Georgia,serif">3</text>
+<text x="190" y="486" fill="#fff" font-size="28" font-weight="700">National principles and frameworks</text>
+<text x="190" y="520" fill="#c9b8ae" font-size="21">AI authorities and ministries. Mostly voluntary on paper</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">No general AI law was found in force in any GCC country on 8 December 2026.</text>
+</svg>
