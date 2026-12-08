@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">How common is shadow AI?</title>
+<desc id="d">Bar chart from two surveys. Microsoft and LinkedIn, 2024, 31 countries: 78% of people who use AI at work bring their own tools. Deloitte, United Kingdom, 2026: 46% of generative AI users use free tools at work, 31% use tools their employer does not know about, and 17% pay for their own tools.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="92" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">MALI CONSULTS</text>
+<text x="80" y="156" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Most AI at work arrives with the employee</text>
+<text x="80" y="220" fill="#eadfd3" font-size="23">AI users who bring their own AI tools to work (31 countries, 2024)</text>
+<rect x="80" y="232" width="670" height="26" rx="10" fill="#d9b36c"/>
+<text x="766" y="255" fill="#fff" font-size="28" font-weight="700">78%</text>
+<text x="80" y="302" fill="#eadfd3" font-size="23">UK users of generative AI who use free tools at work (2026)</text>
+<rect x="80" y="314" width="395" height="26" rx="10" fill="#c98a9a"/>
+<text x="491" y="337" fill="#fff" font-size="28" font-weight="700">46%</text>
+<text x="80" y="384" fill="#eadfd3" font-size="23">UK users whose employer does not know about a tool they use (2026)</text>
+<rect x="80" y="396" width="266" height="26" rx="10" fill="#c98a9a"/>
+<text x="362" y="419" fill="#fff" font-size="28" font-weight="700">31%</text>
+<text x="80" y="466" fill="#eadfd3" font-size="23">UK users who pay for their own AI tool (2026)</text>
+<rect x="80" y="478" width="146" height="26" rx="10" fill="#c98a9a"/>
+<text x="242" y="501" fill="#fff" font-size="28" font-weight="700">17%</text>
+<text x="80" y="566" fill="#c9b8ae" font-size="20">Two different surveys, so the bars are not directly comparable.</text>
+<text x="80" y="594" fill="#c9b8ae" font-size="20">Sources: Microsoft and LinkedIn, Work Trend Index 2024; Deloitte GenAI Workforce Survey 2026.</text>
+</svg>
