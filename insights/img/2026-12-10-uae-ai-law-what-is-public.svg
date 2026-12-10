@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">What is public about the UAE AI decree-law on 10 December 2026</title>
+<desc id="d">A published UAE law entry normally shows five things: the announcement, the law number, the issue date, the date it comes into force, and the Official Gazette issue number. On 10 December 2026 only the announcement is public. The other four are not.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">What is public on 10 December 2026</text>
+<rect x="80" y="198" width="1040" height="58" rx="12" fill="#4c1b2c"/>
+<path d="M116 228l14 15 26-30" stroke="#d9b36c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="236" fill="#fff" font-size="27" font-weight="700">The announcement</text>
+<rect x="80" y="264" width="1040" height="58" rx="12" fill="#33101b"/>
+<path d="M116 282l34 24M150 282l-34 24" stroke="#9c8172" stroke-width="4.5" stroke-linecap="round"/>
+<text x="186" y="302" fill="#cbbbb1" font-size="27" font-weight="400">The law number</text>
+<rect x="80" y="330" width="1040" height="58" rx="12" fill="#33101b"/>
+<path d="M116 348l34 24M150 348l-34 24" stroke="#9c8172" stroke-width="4.5" stroke-linecap="round"/>
+<text x="186" y="368" fill="#cbbbb1" font-size="27" font-weight="400">The issue date</text>
+<rect x="80" y="396" width="1040" height="58" rx="12" fill="#33101b"/>
+<path d="M116 414l34 24M150 414l-34 24" stroke="#9c8172" stroke-width="4.5" stroke-linecap="round"/>
+<text x="186" y="434" fill="#cbbbb1" font-size="27" font-weight="400">The date it comes into force</text>
+<rect x="80" y="462" width="1040" height="58" rx="12" fill="#33101b"/>
+<path d="M116 480l34 24M150 480l-34 24" stroke="#9c8172" stroke-width="4.5" stroke-linecap="round"/>
+<text x="186" y="500" fill="#cbbbb1" font-size="27" font-weight="400">The Official Gazette issue number</text>
+<text x="80" y="600" fill="#c9b8ae" font-size="21">Checked on uaelegislation.gov.ae, 10 December 2026. The decree-law has no entry there yet.</text>
+</svg>

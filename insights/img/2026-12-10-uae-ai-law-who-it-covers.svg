@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Who the UAE AI decree-law covers</title>
+<desc id="d">Two columns. Covered: federal entities; their committees; entities and persons entrusted with government-related tasks. Not covered: private sector establishments; establishments in free zones and financial free zones; use limited to generating content, analysing information or making suggestions where the system cannot determine a course of action or act through other tools.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Who the law covers, and who it does not</text>
+<rect x="80" y="205" width="500" height="340" rx="16" fill="#4c1b2c" stroke="#d9b36c" stroke-width="2"/>
+<rect x="620" y="205" width="500" height="340" rx="16" fill="#35101c" stroke="#8a6a52" stroke-width="2"/>
+<text x="112" y="258" fill="#d9b36c" font-size="26" font-weight="700">COVERED</text>
+<text x="652" y="258" fill="#c9b8ae" font-size="26" font-weight="700">NOT COVERED</text>
+<circle cx="122" cy="304" r="7" fill="#d9b36c"/>
+<text x="148" y="312" fill="#fff" font-size="25">Federal entities</text>
+<circle cx="122" cy="348" r="7" fill="#d9b36c"/>
+<text x="148" y="356" fill="#fff" font-size="25">Their committees</text>
+<circle cx="122" cy="392" r="7" fill="#d9b36c"/>
+<text x="148" y="400" fill="#fff" font-size="25">Entities and persons entrusted</text>
+<text x="148" y="444" fill="#fff" font-size="25">with government-related tasks</text>
+<path d="M656 296l16 16M672 296l-16 16" stroke="#c9b8ae" stroke-width="3.5" stroke-linecap="round"/>
+<text x="692" y="312" fill="#e8dcd4" font-size="24">Private sector establishments</text>
+<path d="M656 340l16 16M672 340l-16 16" stroke="#c9b8ae" stroke-width="3.5" stroke-linecap="round"/>
+<text x="692" y="356" fill="#e8dcd4" font-size="24">Free zones and financial free zones</text>
+<path d="M656 384l16 16M672 384l-16 16" stroke="#c9b8ae" stroke-width="3.5" stroke-linecap="round"/>
+<text x="692" y="400" fill="#e8dcd4" font-size="24">Use limited to generating content,</text>
+<text x="692" y="444" fill="#e8dcd4" font-size="24">analysing or suggesting, where the</text>
+<text x="692" y="478" fill="#e8dcd4" font-size="24">system cannot act on its own</text>
+<text x="80" y="592" fill="#c9b8ae" font-size="21">Source: WAM announcement, 8 December 2026. The decree-law text has not been published.</text>
+</svg>

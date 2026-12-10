@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Five duties in the UAE AI decree-law</title>
+<desc id="d">Five duties. One: classify the risk before and during use, and check the system suits the task. Two: human review proportionate to the risk and to the system's autonomy. Three: tell a person when AI materially shaped a decision with legal effect on them. Four: no erosion of safeguards, time limits, or rights of grievance, objection, appeal and review. Five: data available to the system only within the authorised purpose, with measures against unauthorised access.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Five duties worth copying</text>
+<rect x="80" y="196" width="1040" height="62" rx="12" fill="#4c1b2c"/>
+<text x="112" y="238" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">1</text>
+<text x="162" y="226" fill="#fff" font-size="26" font-weight="700">Classify the risk</text>
+<text x="162" y="250" fill="#d8c8be" font-size="21">before and during use, and check the system suits the task</text>
+<rect x="80" y="266" width="1040" height="62" rx="12" fill="#4c1b2c"/>
+<text x="112" y="308" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">2</text>
+<text x="162" y="296" fill="#fff" font-size="26" font-weight="700">Human review in proportion</text>
+<text x="162" y="320" fill="#d8c8be" font-size="21">to the risk and to how much the system acts on its own</text>
+<rect x="80" y="336" width="1040" height="62" rx="12" fill="#4c1b2c"/>
+<text x="112" y="378" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">3</text>
+<text x="162" y="366" fill="#fff" font-size="26" font-weight="700">Tell the person</text>
+<text x="162" y="390" fill="#d8c8be" font-size="21">when AI materially shaped a decision with legal effect on them</text>
+<rect x="80" y="406" width="1040" height="62" rx="12" fill="#4c1b2c"/>
+<text x="112" y="448" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">4</text>
+<text x="162" y="436" fill="#fff" font-size="26" font-weight="700">No right quietly removed</text>
+<text x="162" y="460" fill="#d8c8be" font-size="21">safeguards, time limits, grievance, objection, appeal, review</text>
+<rect x="80" y="476" width="1040" height="62" rx="12" fill="#4c1b2c"/>
+<text x="112" y="518" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">5</text>
+<text x="162" y="506" fill="#fff" font-size="26" font-weight="700">Data only for the purpose</text>
+<text x="162" y="530" fill="#d8c8be" font-size="21">authorised, with measures against unauthorised access or change</text>
+<text x="80" y="600" fill="#c9b8ae" font-size="21">As reported by WAM, 8 December 2026. Wording shortened; the law itself is not yet published.</text>
+</svg>
