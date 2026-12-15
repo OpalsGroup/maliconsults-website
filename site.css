@@ -155,3 +155,43 @@ ul.readnext{list-style:none;margin:0!important;padding:0!important}
 .filter button{font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
 .filter button:hover{border-color:var(--teal)}
 .filter button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* --- homepage upgrade, 15 Dec 2026: hero actions, facts strip, richer service cards, book panel, closing band --- */
+.herocta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;transition:transform .15s,filter .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--mint);color:var(--deep)}
+.btn-gold:hover{filter:brightness(1.08)}
+.btn-ghost{border-color:var(--mint);color:var(--mint)}
+.btn-ghost:hover{background:rgba(217,179,108,.12)}
+.hero a.btn-ghost{color:var(--mint)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats div{padding:4px 8px}
+.stats b{display:block;font-family:Georgia,serif;font-size:30px;line-height:1.1;color:var(--navy);margin-bottom:6px}
+.stats span{font-size:14px;color:var(--mute)}
+section.strip{padding:34px 0;border-bottom:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc .card{display:flex;flex-direction:column}
+.svc .price{font-family:Georgia,serif;font-size:27px;color:var(--navy);margin:2px 0 2px}
+.svc .dur{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+.svc .card>p{flex:1}
+.facts{margin:16px 0 0;padding:14px 16px;border-radius:10px;background:var(--bg);font-size:14px;color:var(--ink)}
+.facts div{display:flex;gap:8px;padding:3px 0}
+.facts dt{min-width:84px;color:var(--mute);flex:none}
+.facts dd{margin:0}
+.bookpanel{display:grid;grid-template-columns:168px 1fr;gap:28px;align-items:start;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:14px;padding:26px;background:#fff}
+.bookcover{width:168px;height:auto;display:block;border-radius:8px;box-shadow:0 10px 26px rgba(11,26,48,.3)}
+.bookpanel h3{margin:0 0 4px;font-size:22px;color:var(--navy)}
+.bookpanel .by{font-size:14px;color:var(--mute);margin:0 0 14px}
+.bookpanel p{margin:0 0 12px;color:var(--mute)}
+.madewith{font-size:14px;color:var(--ink);background:var(--bg);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;padding:11px 15px;margin:4px 0 16px}
+.buy{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.buy a{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.buy a:hover{filter:brightness(1.15)}
+.buy .fmt{font-size:14px;color:var(--mute)}
+.band{background:var(--navy);color:#fff}
+.band h2{color:#fff}
+.band .lead{color:rgba(255,255,255,.85);margin-bottom:24px}
+.band a.btn-ghost{color:var(--mint)}
+@media(max-width:900px){.svc{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.bookpanel{grid-template-columns:1fr;justify-items:center;text-align:center}.bookpanel .buy{justify-content:center}.madewith{text-align:left}}
