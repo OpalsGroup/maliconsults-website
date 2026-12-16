@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">How one AI vendor became a way into 700 companies</title>
+<desc id="d">The chain of the Salesloft Drift compromise. Between March and June 2025 the vendor's GitHub account is accessed: repositories downloaded, a guest user added, workflows created. Before August the attacker reaches the vendor's cloud and takes the OAuth tokens the AI chat agent holds for its customers. Between 8 and 18 August 2025 the tokens are used against customers; they are valid credentials, so multi-factor authentication never applies. The result is more than 700 organisations with support-case text exported and searched for secrets. The AI agent was never broken into. What was taken was the key it held on its customers' behalf.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">One vendor, 700 companies</text>
+<rect x="80" y="200" width="1040" height="86" rx="12" fill="#4c1b2c"/>
+<text x="112" y="236" fill="#d9b36c" font-size="19" font-weight="700">Mar–Jun 2025</text>
+<text x="112" y="264" fill="#b9a99f" font-size="16">&#8595;</text>
+<text x="330" y="236" fill="#fff" font-size="22" font-weight="700">The vendor's GitHub account is accessed</text>
+<text x="330" y="264" fill="#d8c8be" font-size="19">repositories downloaded, a guest user added, workflows created</text>
+<rect x="80" y="300" width="1040" height="86" rx="12" fill="#4c1b2c"/>
+<text x="112" y="336" fill="#d9b36c" font-size="19" font-weight="700">Before August</text>
+<text x="112" y="364" fill="#b9a99f" font-size="16">&#8595;</text>
+<text x="330" y="336" fill="#fff" font-size="22" font-weight="700">The attacker reaches the vendor's cloud</text>
+<text x="330" y="364" fill="#d8c8be" font-size="19">and takes the OAuth tokens the AI chat agent holds for its customers</text>
+<rect x="80" y="400" width="1040" height="86" rx="12" fill="#4c1b2c"/>
+<text x="112" y="436" fill="#d9b36c" font-size="19" font-weight="700">8–18 Aug 2025</text>
+<text x="112" y="464" fill="#b9a99f" font-size="16">&#8595;</text>
+<text x="330" y="436" fill="#fff" font-size="22" font-weight="700">The tokens are used against customers</text>
+<text x="330" y="464" fill="#d8c8be" font-size="19">they are valid credentials, so multi-factor authentication never applies</text>
+<rect x="80" y="500" width="1040" height="86" rx="12" fill="#4c1b2c"/>
+<text x="112" y="536" fill="#d9b36c" font-size="19" font-weight="700">Result</text>
+<text x="112" y="564" fill="#b9a99f" font-size="16"></text>
+<text x="330" y="536" fill="#fff" font-size="22" font-weight="700">More than 700 organisations</text>
+<text x="330" y="564" fill="#d8c8be" font-size="19">support-case text exported, and searched for secrets</text>
+<text x="80" y="606" fill="#d9b36c" font-size="20" font-weight="700">The AI agent was never broken into. What was taken was the key it held on its customers' behalf.</text>
+</svg>

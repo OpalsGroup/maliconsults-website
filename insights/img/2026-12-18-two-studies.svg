@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Two studies of AI phishing, two different answers</title>
+<desc id="d">Share of recipients who clicked, by study. In the study by Heiding and colleagues, with 101 people: generic control 12 per cent, fully automated AI 54 per cent, human expert 54 per cent. In the field study by TU Berlin, Inria and Ruhr-University Bochum, with 7,741 people: generic 4.1 per cent, AI spear phishing 10.0 per cent, human spear phishing 24.2 per cent. The famous figure comes from the smaller study. The larger one found humans still better than the machine.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">Two studies, two answers</text>
+<text x="80" y="206" fill="#c9a06a" font-size="18" font-weight="700" letter-spacing="1">SHARE OF RECIPIENTS WHO CLICKED, BY STUDY</text>
+<text x="80" y="236" fill="#fff" font-size="21" font-weight="700">Heiding and colleagues · 101 people</text>
+<text x="80" y="278" fill="#d8c8be" font-size="18">Generic control</text>
+<rect x="360" y="260" width="152" height="24" rx="5" fill="#8c6b55"/>
+<text x="526" y="279" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">12%</text>
+<text x="80" y="316" fill="#d8c8be" font-size="18">AI, fully automated</text>
+<rect x="360" y="298" width="684" height="24" rx="5" fill="#d9b36c"/>
+<text x="1058" y="317" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">54%</text>
+<text x="80" y="354" fill="#d8c8be" font-size="18">Human expert</text>
+<rect x="360" y="336" width="684" height="24" rx="5" fill="#c9a06a"/>
+<text x="1058" y="355" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">54%</text>
+<text x="80" y="396" fill="#fff" font-size="21" font-weight="700">TU Berlin, Inria, Bochum · 7,741 people</text>
+<text x="80" y="438" fill="#d8c8be" font-size="18">Generic</text>
+<rect x="360" y="420" width="51" height="24" rx="5" fill="#8c6b55"/>
+<text x="425" y="439" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">4.1%</text>
+<text x="80" y="476" fill="#d8c8be" font-size="18">AI spear phishing</text>
+<rect x="360" y="458" width="126" height="24" rx="5" fill="#d9b36c"/>
+<text x="500" y="477" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">10.0%</text>
+<text x="80" y="514" fill="#d8c8be" font-size="18">Human spear phishing</text>
+<rect x="360" y="496" width="306" height="24" rx="5" fill="#c9a06a"/>
+<text x="680" y="515" fill="#fff" font-size="19" font-weight="700" font-family="Georgia,serif">24.2%</text>
+<text x="80" y="596" fill="#d9b36c" font-size="20" font-weight="700">The famous figure comes from the smaller study. The larger one found humans still better than the machine.</text>
+</svg>

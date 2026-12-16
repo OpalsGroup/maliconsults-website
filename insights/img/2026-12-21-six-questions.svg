@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Six questions before connecting the next AI tool</title>
+<desc id="d">Six questions. One: what can it reach, and could you list it today, since an AI tool joined to your systems holds a standing key. Two: does its access expire by itself, because a token that never expires is a password you have forgotten you issued. Three: can you revoke it in minutes without the vendor, since the organisations that recovered fastest cut the connection themselves. Four: would you see a bulk export, given the attacker checked the rate limits first and then stayed under them. Five: what secrets are sitting in your support tickets, because that is where the keys were found, not in the database. Six: who signs off a new AI connection, and if the answer is whoever bought the tool, that is the finding. Not one of these is a question about artificial intelligence. They are all questions about access.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">Six questions before the next tool</text>
+<rect x="80" y="188" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="226" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">1</text>
+<text x="156" y="213" fill="#fff" font-size="23" font-weight="700">What can it reach, and could you list it today?</text>
+<text x="156" y="235" fill="#d8c8be" font-size="18">an AI tool joined to your systems holds a standing key; find out what it opens</text>
+<rect x="80" y="252" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="290" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">2</text>
+<text x="156" y="277" fill="#fff" font-size="23" font-weight="700">Does its access expire by itself?</text>
+<text x="156" y="299" fill="#d8c8be" font-size="18">a token that never expires is a password you have forgotten you issued</text>
+<rect x="80" y="316" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="354" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">3</text>
+<text x="156" y="341" fill="#fff" font-size="23" font-weight="700">Can you revoke it in minutes, without the vendor?</text>
+<text x="156" y="363" fill="#d8c8be" font-size="18">the organisations that recovered fastest cut the connection themselves</text>
+<rect x="80" y="380" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="418" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">4</text>
+<text x="156" y="405" fill="#fff" font-size="23" font-weight="700">Would you see a bulk export?</text>
+<text x="156" y="427" fill="#d8c8be" font-size="18">the attacker checked the rate limits first, then stayed under them</text>
+<rect x="80" y="444" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="482" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">5</text>
+<text x="156" y="469" fill="#fff" font-size="23" font-weight="700">What secrets are sitting in your support tickets?</text>
+<text x="156" y="491" fill="#d8c8be" font-size="18">search them; that is where the keys were found, not in the database</text>
+<rect x="80" y="508" width="1040" height="56" rx="11" fill="#4c1b2c"/>
+<text x="110" y="546" fill="#d9b36c" font-size="28" font-weight="700" font-family="Georgia,serif">6</text>
+<text x="156" y="533" fill="#fff" font-size="23" font-weight="700">Who signs off a new AI connection?</text>
+<text x="156" y="555" fill="#d8c8be" font-size="18">if the answer is whoever bought the tool, that is the finding</text>
+<text x="80" y="606" fill="#d9b36c" font-size="20" font-weight="700">Not one of these is a question about artificial intelligence. They are all questions about access.</text>
+</svg>

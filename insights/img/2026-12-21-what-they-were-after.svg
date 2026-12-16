@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">What the attackers were actually after</title>
+<desc id="d">Not the customer list, but what people had pasted into support tickets: API keys, Snowflake tokens, cloud credentials, passwords and configuration details. Cloudflare searched the stolen data and found 104 of its own API tokens in it, not because Cloudflare was careless but because customers had pasted them into support tickets; all 104 were rotated. Your support system is a credential store and nobody designed it to be one. If a security company had 104 keys sitting in its tickets, the question is how many are sitting in yours.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">What they were actually after</text>
+<text x="80" y="206" fill="#c9a06a" font-size="18" font-weight="700" letter-spacing="1">NOT THE CUSTOMER LIST — WHAT PEOPLE HAD PASTED INTO SUPPORT TICKETS</text>
+<rect x="80" y="240" width="196" height="64" rx="11" fill="#4c1b2c"/>
+<text x="178" y="278" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">API keys</text>
+<rect x="286" y="240" width="196" height="64" rx="11" fill="#4c1b2c"/>
+<text x="384" y="278" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Snowflake tokens</text>
+<rect x="492" y="240" width="196" height="64" rx="11" fill="#4c1b2c"/>
+<text x="590" y="278" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Cloud credentials</text>
+<rect x="698" y="240" width="196" height="64" rx="11" fill="#4c1b2c"/>
+<text x="796" y="278" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Passwords</text>
+<rect x="904" y="240" width="196" height="64" rx="11" fill="#4c1b2c"/>
+<text x="1002" y="278" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Config details</text>
+<rect x="80" y="340" width="1040" height="150" rx="12" fill="#4c1b2c"/>
+<text x="112" y="386" fill="#d9b36c" font-size="34" font-weight="700" font-family="Georgia,serif">104</text>
+<text x="112" y="420" fill="#d8c8be" font-size="17">API tokens</text>
+<text x="300" y="382" fill="#fff" font-size="21">Cloudflare searched the stolen data and found 104 of its own API tokens</text>
+<text x="300" y="412" fill="#fff" font-size="21">in it. Not because Cloudflare was careless, but because customers had</text>
+<text x="300" y="442" fill="#fff" font-size="21">pasted them into support tickets. All 104 were rotated.</text>
+<text x="80" y="548" fill="#d9b36c" font-size="20" font-weight="700">Your support system is a credential store. Nobody designed it to be one.</text>
+<text x="80" y="582" fill="#b9a99f" font-size="19">If a security company had 104 keys sitting in its tickets, the question is how many are sitting in yours.</text>
+</svg>

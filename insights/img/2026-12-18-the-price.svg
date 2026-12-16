@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">What both studies agree on: the price</title>
+<desc id="d">What both studies agree on. Three cents is the cost of one personalised phishing email, including the web search, the model and the writing. One hundred and fifty dollars is enough to target every one of the 3,310 staff the researchers could find public information about. Public information was found for 4,010 of the 7,741 employees. Targeted phishing used to be rationed because it cost human hours. It is not rationed any more.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="44" font-weight="700" font-family="Georgia,serif">What both agree on: the price</text>
+<text x="80" y="210" fill="#c9a06a" font-size="18" font-weight="700" letter-spacing="1">WHAT BOTH STUDIES AGREE ON</text>
+<rect x="80" y="250" width="1040" height="96" rx="12" fill="#4c1b2c"/>
+<text x="112" y="312" fill="#d9b36c" font-size="40" font-weight="700" font-family="Georgia,serif">$0.03</text>
+<text x="420" y="294" fill="#fff" font-size="20">the cost of one personalised phishing email, including the web</text>
+<text x="420" y="322" fill="#d8c8be" font-size="20"> search, the model and the writing</text>
+<rect x="80" y="362" width="1040" height="96" rx="12" fill="#4c1b2c"/>
+<text x="112" y="424" fill="#d9b36c" font-size="40" font-weight="700" font-family="Georgia,serif">$150</text>
+<text x="420" y="406" fill="#fff" font-size="20">enough to target every one of the 3,310 staff the researchers </text>
+<text x="420" y="434" fill="#d8c8be" font-size="20">could find public information about</text>
+<rect x="80" y="474" width="1040" height="96" rx="12" fill="#4c1b2c"/>
+<text x="112" y="536" fill="#d9b36c" font-size="40" font-weight="700" font-family="Georgia,serif">4,010 of 7,741</text>
+<text x="420" y="518" fill="#fff" font-size="20">employees for whom usable public information was found on the </text>
+<text x="420" y="546" fill="#d8c8be" font-size="20">open web</text>
+<text x="80" y="606" fill="#d9b36c" font-size="20" font-weight="700">Targeted phishing used to be rationed because it cost human hours. It is not rationed any more.</text>
+</svg>
