@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">Three deepfake cases, one shape</title>
+<desc id="d">Three cases set side by side. Hong Kong 2024: it started with a message from the company&#x27;s chief financial officer demanding secrecy; a video call of familiar faces settled the worker&#x27;s doubt; HK$200 million was paid. Ferrari, July 2024: it started with a WhatsApp message from a number that was not the chief executive&#x27;s; one question only the real chief executive could answer ended it; nothing was paid. Singapore, May 2026: it started with a WhatsApp message posing as a cabinet secretary; a Zoom call of national officials settled the doubt; S$4.9 million was paid. In every case the approach arrived elsewhere first. The call was not the attack, it was the reassurance.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">Three cases, one shape</text>
+<text x="112" y="212" fill="#c9a06a" font-size="17" font-weight="700" letter-spacing="1">THE CASE</text>
+<text x="372" y="212" fill="#c9a06a" font-size="17" font-weight="700" letter-spacing="1">HOW IT STARTED, OFF CAMERA</text>
+<text x="702" y="212" fill="#c9a06a" font-size="17" font-weight="700" letter-spacing="1">WHAT SETTLED IT</text>
+<text x="1120" y="212" fill="#c9a06a" font-size="17" font-weight="700" letter-spacing="1" text-anchor="end">PAID</text>
+<rect x="80" y="236" width="1040" height="104" rx="12" fill="#4c1b2c"/>
+<text x="112" y="286" fill="#fff" font-size="21" font-weight="700" font-family="Georgia,serif">Hong Kong, 2024</text>
+<text x="372" y="278" fill="#fff" font-size="20">Message from the &#8220;CFO&#8221;,</text>
+<text x="372" y="306" fill="#d8c8be" font-size="20">secrecy demanded</text>
+<text x="702" y="278" fill="#fff" font-size="20">A video call of</text>
+<text x="702" y="306" fill="#d8c8be" font-size="20">familiar faces</text>
+<rect x="976" y="268" width="128" height="40" rx="10" fill="#8c2b3f"/>
+<text x="1040" y="295" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">HK$200m</text>
+<rect x="80" y="352" width="1040" height="104" rx="12" fill="#4c1b2c"/>
+<text x="112" y="402" fill="#fff" font-size="21" font-weight="700" font-family="Georgia,serif">Ferrari, July 2024</text>
+<text x="372" y="394" fill="#fff" font-size="20">WhatsApp from a number</text>
+<text x="372" y="422" fill="#d8c8be" font-size="20">that was not his</text>
+<text x="702" y="394" fill="#fff" font-size="20">One question only the</text>
+<text x="702" y="422" fill="#d8c8be" font-size="20">real CEO could answer</text>
+<rect x="976" y="384" width="128" height="40" rx="10" fill="#2f6b4f"/>
+<text x="1040" y="411" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Nothing</text>
+<rect x="80" y="468" width="1040" height="104" rx="12" fill="#4c1b2c"/>
+<text x="112" y="518" fill="#fff" font-size="21" font-weight="700" font-family="Georgia,serif">Singapore, May 2026</text>
+<text x="372" y="510" fill="#fff" font-size="20">WhatsApp posing as a</text>
+<text x="372" y="538" fill="#d8c8be" font-size="20">cabinet secretary</text>
+<text x="702" y="510" fill="#fff" font-size="20">A Zoom call of</text>
+<text x="702" y="538" fill="#d8c8be" font-size="20">national officials</text>
+<rect x="976" y="500" width="128" height="40" rx="10" fill="#8c2b3f"/>
+<text x="1040" y="527" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">S$4.9m</text>
+<text x="80" y="600" fill="#d9b36c" font-size="21" font-weight="700">In every case the approach arrived elsewhere first. The call was not the attack &#8212; it was the reassurance.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="Segoe UI,system-ui,Roboto,Arial,sans-serif">
+<title id="t">What the FBI's AI figure actually counts</title>
+<desc id="d">Figures reported to the FBI's Internet Crime Complaint Centre for 2025. All reported cybercrime losses were 20.88 billion dollars. Losses in complaints that mentioned artificial intelligence were 893.3 million dollars. Of those, business email compromise accounted for 30.3 million dollars. Read it as a floor, not a measurement: the FBI notes that many victims do not realise how far AI was involved, so the figure counts only what people recognised and reported.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0c16"/><stop offset=".6" stop-color="#3d1220"/><stop offset="1" stop-color="#5a1a2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="88" fill="#d9b36c" font-size="22" font-weight="700" letter-spacing="2">AI FOR ENTERPRISE LEADERS</text>
+<text x="80" y="150" fill="#fff" font-size="46" font-weight="700" font-family="Georgia,serif">What the FBI's AI figure counts</text>
+<text x="80" y="206" fill="#c9a06a" font-size="19" font-weight="700" letter-spacing="1">UNITED STATES, 2025 · REPORTED TO THE FBI'S INTERNET CRIME COMPLAINT CENTRE</text>
+<text x="80" y="244" fill="#fff" font-size="22">All reported cybercrime losses</text>
+<rect x="80" y="258" width="1000" height="34" rx="6" fill="#8c2b3f"/>
+<text x="1096" y="284" fill="#fff" font-size="24" font-weight="700" font-family="Georgia,serif" text-anchor="end">$20.88 billion</text>
+<text x="80" y="334" fill="#fff" font-size="22">Losses in complaints that mentioned AI</text>
+<rect x="80" y="348" width="43" height="34" rx="6" fill="#d9b36c"/>
+<text x="139" y="374" fill="#fff" font-size="24" font-weight="700" font-family="Georgia,serif" text-anchor="start">$893.3 million</text>
+<text x="80" y="424" fill="#fff" font-size="22">Of those: business email compromise</text>
+<rect x="80" y="438" width="8" height="34" rx="6" fill="#c9a06a"/>
+<text x="104" y="464" fill="#fff" font-size="24" font-weight="700" font-family="Georgia,serif" text-anchor="start">$30.3 million</text>
+<rect x="80" y="514" width="1040" height="88" rx="12" fill="#4c1b2c"/>
+<text x="112" y="550" fill="#d9b36c" font-size="21" font-weight="700">Read it as a floor, not a measurement.</text>
+<text x="112" y="580" fill="#d8c8be" font-size="19">The FBI notes many victims do not realise how far AI was involved. It counts what people recognised.</text>
+</svg>
