@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://maliconsults.goatcounter.com; connect-src https://maliconsults.goatcounter.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://maliconsults.com/insights/2026-12-21-the-ai-vendor-you-connected.html">
+<meta property="og:site_name" content="MALI Consults">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The AI vendor you connected is a way in — Mostafa Ali">
+<meta property="og:description" content="One chat agent was compromised and more than 700 organisations lost data &mdash; including several security companies. The model was never touched. What was taken was the key it held on their behalf.">
+<meta property="og:url" content="https://maliconsults.com/insights/2026-12-21-the-ai-vendor-you-connected.html">
+<meta property="og:image" content="https://maliconsults.com/img/share-2026-12-21-the-ai-vendor-you-connected.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>The AI vendor you connected is a way in — Mostafa Ali</title>
+<meta name="description" content="One chat agent was compromised and more than 700 organisations lost data &mdash; including several security companies. The model was never touched. What was taken was the key it held on their behalf.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233d1220'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23d9b36c'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="s-sec">
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="../index.html"><span class="mark"><i></i></span>MALI Consults</a>
+    <nav aria-label="Main">
+      <a href="../index.html#profile">Profile</a>
+      <a href="../index.html#advisory">Advisory</a>
+      <a href="../services.html">Services</a>
+      <a href="../publications.html" aria-current="page">Writing</a>
+      <a href="../book.html">Book a call</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+<div class="hero article">
+  <div class="wrap">
+    <p class="eyebrow"><a href="../publications.html" style="color:inherit;text-decoration:none">AI for Enterprise Leaders</a> · Security by AI and for AI</p>
+    <h1>The AI vendor you connected is a way in</h1>
+    <p>One chat agent was compromised and more than 700 organisations lost data &mdash; including several security companies. The model was never touched. What was taken was the key it held on their behalf.</p>
+    <p class="byline">By <a href="../index.html">Mostafa Ali</a> · <time datetime="2026-12-21">21 December 2026</time></p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="prose">
+      <h2>Nobody hacked the AI</h2>
+
+      <p>In August 2025 more than 700 organisations had data taken out of their customer-relationship systems. Among them were Cloudflare, Palo Alto Networks, Zscaler, Workday, CyberArk and HackerOne &mdash; several of them companies that sell security for a living.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+
+      <p>The way in was an AI chat agent. Not a model that was tricked, not a prompt that was injected, not a clever piece of adversarial input. The agent behaved exactly as designed throughout. What the attacker took was the key it was holding.</p>
+
+      <p>Drift is a chat agent that sits on a company&rsquo;s website, talks to visitors, and writes what it learns into that company&rsquo;s Salesforce. To do that, it holds an OAuth token for each customer &mdash; a standing credential that lets it act inside their systems without a person present.</p>
+
+      <h2>The chain</h2>
+
+      <figure class="figure"><img src="img/2026-12-21-the-chain.svg" width="1200" height="630" alt="The chain of the Salesloft Drift compromise. Between March and June 2025 the vendor's GitHub account is accessed: repositories downloaded, a guest user added, workflows created. Before August the attacker reaches the vendor's cloud and takes the OAuth tokens the AI chat agent holds for its customers. Between 8 and 18 August 2025 the tokens are used against customers; they are valid credentials, so multi-factor authentication never applies. The result is more than 700 organisations with support-case text exported and searched for secrets. The AI agent was never broken into. What was taken was the key it held on its customers' behalf."></figure>
+
+      <p>The attacker, tracked as UNC6395, reached the vendor&rsquo;s source-code account some months earlier, then its cloud environment, and took the tokens. Between 8 and 18 August they used those tokens against the vendor&rsquo;s customers. Salesloft and Salesforce revoked every Drift token on 20 August, which stopped it.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+
+      <p>Note what the defenders were up against. A valid OAuth token is not a stolen password. It is the credential your own system issued, to an application you approved, for access you granted. Multi-factor authentication does not apply to it, because the token is what you get <i>after</i> authentication. Your login alerts stay quiet. Nothing anomalous appears, because nothing anomalous happened: the approved application did the thing it was approved to do.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+
+      <h2>What they were actually after</h2>
+
+      <p>Here the story becomes more useful, and less about AI than it first appears.</p>
+
+      <p>The attackers did not want the customer list. They wanted what people had pasted into support tickets. The regulator&rsquo;s alert to member firms lists it plainly: API keys, Snowflake tokens, cloud credentials and passwords, sitting in the text of support cases.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup></p>
+
+      <figure class="figure"><img src="img/2026-12-21-what-they-were-after.svg" width="1200" height="630" alt="Not the customer list, but what people had pasted into support tickets: API keys, Snowflake tokens, cloud credentials, passwords and configuration details. Cloudflare searched the stolen data and found 104 of its own API tokens in it, not because Cloudflare was careless but because customers had pasted them into support tickets; all 104 were rotated. Your support system is a credential store and nobody designed it to be one. If a security company had 104 keys sitting in its tickets, the question is how many are sitting in yours."></figure>
+
+      <p>Cloudflare published an unusually frank account of its own exposure. The attacker probed on 9 August, logged in on 12 August at 22:14 UTC, and exported data on 17 August between about 11:11 and 11:15. Cloudflare was told by Salesforce and Salesloft on 23 August and notified its own customers on 2 September.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+
+      <p>Then Cloudflare searched the stolen material itself. It found <b>104 Cloudflare API tokens</b> inside it. There was no sign any had been used, and all 104 were rotated.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+
+      <p>Read that number properly, because it is the most transferable fact in the whole incident. Those tokens were not in a database designed to hold credentials. They were in support tickets, because customers had pasted them there while asking for help &mdash; the most ordinary thing in the world to do. One of the better-run security organisations in the industry had 104 live keys sitting in its helpdesk, and only discovered it by reading through a breach.</p>
+
+      <p>Your support system is a credential store. Nobody designed it to be one, nobody classified it as one, and it is almost certainly not covered by whatever rules you have about where secrets may live.</p>
+
+      <h2>The patience is the part to take seriously</h2>
+
+      <p>Cloudflare&rsquo;s timeline records something worth dwelling on. On 14 August the attacker spent hours simply mapping the environment: counting accounts, contacts and users, working out how support cases are assigned and escalated, confirming this was production rather than a test system, and checking the API rate limits. On 16 August they ran a single count of case records as a dry run. The export came the next day.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+
+      <p>Cloudflare&rsquo;s reading is that the attacker was learning the thresholds in order to stay under them. This is not a smash and grab. It is someone who understood that the only thing likely to catch them was volume, and who took three days to make sure volume never spiked.</p>
+
+      <p>Any detection built purely on &ldquo;unusual access by an approved application&rdquo; would have had very little to work with.</p>
+
+      <h2>Why this will keep happening</h2>
+
+      <p>Every AI tool worth buying wants to be connected to something. A chat agent that cannot write to your CRM is a toy. An assistant that cannot read your documents is a demonstration. The value and the risk come from the same place: the tool holds a standing credential into a system that matters, and it holds it continuously, on behalf of a person who is not watching.</p>
+
+      <p>That is a meaningful difference from traditional software integrations, and not because the AI is dangerous. It is because these tools are bought quickly, often by a business team rather than IT, specifically because they are easy to connect. The sales pitch is that setup takes ten minutes. What takes ten minutes is granting the access.</p>
+
+      <p>The regulator&rsquo;s guidance after this incident is notably unexciting, and all the better for it: disconnect the integrations, rotate anything that may have been exposed, review your audit logs for the relevant dates, search your support cases for leaked credentials, and from now on apply least privilege to third-party applications and monitor the integrations you have.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup> There is no AI-specific control in that list, because the failure was not AI-specific.</p>
+
+      <h2>This was the approved tool, not the shadow one</h2>
+
+      <p>Most organisations that worry about AI risk worry about staff pasting company information into tools nobody approved. That is a real problem and worth addressing.</p>
+
+      <p>It is not this problem. Drift was bought deliberately, connected deliberately, and authorised by somebody with the authority to do it. It appeared on an invoice. It would have passed any inventory of approved software, because it was approved software.</p>
+
+      <p>The uncomfortable implication is that the governance most organisations have built &mdash; a list of sanctioned tools, and a policy telling staff to use only those &mdash; would not have touched this. A tool can be entirely legitimate and still be the widest door into your systems, precisely because being legitimate is what got it the key.</p>
+
+      <p>So the inventory that matters is not a list of which AI tools are allowed. It is a list of which outside applications currently hold live credentials into your systems, what each one can reach, and who said yes.</p>
+
+      <h2>What is still not established</h2>
+
+      <p>It is worth being straight about the limits of what is publicly known, because it bears on how much you can rely on vendor disclosure in general.</p>
+
+      <p>The regulator&rsquo;s alert says investigators <i>believe</i> the tokens were obtained earlier through phishing or social engineering.<sup><a href="#s1" aria-label="Source 1">[1]</a></sup> Believe, not established. Cloudflare, for its part, noted that the token used in the first probe on 9 August came from an unclear source, possibly belonging to a different Drift customer altogether.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+
+      <p>Those are candid admissions from serious organisations, and they point at something structural. When the breach happens at your supplier, you do not get to run the investigation. You learn what they choose to publish, when they choose to publish it, and the gaps stay gaps. Cloudflare was told on 23 August about access that began on 12 August &mdash; eleven days in which its customers&rsquo; credentials were in someone else&rsquo;s hands and nobody at Cloudflare knew.<sup><a href="#s2" aria-label="Source 2">[2]</a></sup></p>
+
+      <p>That is not a criticism of the parties involved; eleven days is faster than many disclosures. It is an argument for designing on the assumption that you will find out late. Short-lived credentials, narrow permissions and your own export monitoring all do their work in exactly that window, before anyone tells you anything.</p>
+
+      <h2>Six questions before you connect the next one</h2>
+
+      <figure class="figure"><img src="img/2026-12-21-six-questions.svg" width="1200" height="630" alt="Six questions. One: what can it reach, and could you list it today, since an AI tool joined to your systems holds a standing key. Two: does its access expire by itself, because a token that never expires is a password you have forgotten you issued. Three: can you revoke it in minutes without the vendor, since the organisations that recovered fastest cut the connection themselves. Four: would you see a bulk export, given the attacker checked the rate limits first and then stayed under them. Five: what secrets are sitting in your support tickets, because that is where the keys were found, not in the database. Six: who signs off a new AI connection, and if the answer is whoever bought the tool, that is the finding. Not one of these is a question about artificial intelligence. They are all questions about access."></figure>
+
+      <p><b>What can it reach, and could you produce that list today?</b> Not what it is for &mdash; what it can technically read and write. If nobody can answer within the hour, that is your first finding.</p>
+
+      <p><b>Does its access expire on its own?</b> A token with no expiry is a password you have forgotten you issued. Short lifetimes turn a stolen credential into a brief problem rather than a standing one.</p>
+
+      <p><b>Can you revoke it in minutes, without waiting for the vendor?</b> In this incident the platform owner revoked the tokens centrally, which was fortunate. Do not count on that. Know where your own disconnect button is.</p>
+
+      <p><b>Would a bulk export show up?</b> Not a failed login &mdash; a successful, authorised, slightly-too-large read by an approved application. That is what this looked like from inside.</p>
+
+      <p><b>What is sitting in your support tickets right now?</b> Search them for key patterns. This is a half-day of work and it is the single highest-yield thing on this list, whether or not you use any AI vendor at all.</p>
+
+      <p><b>Who approves a new AI connection?</b> If the honest answer is &ldquo;whoever bought the tool&rdquo;, you have found the gap, and it will not be closed by a policy document that nobody reads before clicking Authorise.</p>
+
+      <h2>What leaders can do</h2>
+
+      <p>It would be comfortable to file this under AI risk and hand it to whoever owns the AI policy. That would be a mistake. Nothing in this incident required a model to misbehave, and no amount of AI governance would have prevented it.</p>
+
+      <p>What it required was an organisation that had granted a durable, high-privilege connection to an outside company, could not easily see what that connection could reach, and was keeping secrets in a place it had never thought of as a place where secrets are kept.</p>
+
+      <p>That describes most organisations, and it described several security vendors in August 2025. The useful question for your next leadership meeting is not whether your AI tools are safe. It is simpler: how many outside applications currently hold a live key into our systems, who approved each one, and how long would it take us to turn them all off?</p>
+
+      <p class="topics"><b>Topics:</b> Supply chain · Third-party risk · AI governance · Access management</p>
+      <h2 id="sources">Sources</h2>
+      <ol class="sources">
+        <li id="s1">&ldquo;Cybersecurity Alert &mdash; Salesloft Drift AI Supply Chain Attack&rdquo;. FINRA, guidance to member firms, on the August 2025 incident. <a href="https://www.finra.org/rules-guidance/guidance/salesloft-drift-AI-supply-chain-attack">finra.org</a>. Opened 16 December 2026.</li>
+        <li id="s2">&ldquo;The impact of the Salesloft Drift breach on Cloudflare and our customers&rdquo;. Cloudflare, 2 September 2025. <a href="https://blog.cloudflare.com/response-to-salesloft-drift-incident">blog.cloudflare.com</a>. Opened 16 December 2026.</li>
+      </ol>
+      <p class="small">Found a mistake? Write to <a href="mailto:contact@maliconsults.com">contact@maliconsults.com</a> and it will be corrected.</p>
+      <div class="cta"><h3>Planning AI in your organisation?</h3><p>Book a 30-minute consultation with Mostafa Ali on AI use cases, strategy or governance.</p><p><a class="go" href="../book.html">Book a 30-minute consultation</a></p></div>
+      <h3 class="rn">Read next</h3>
+      <ul class="readnext"><li><span>Security by AI and for AI</span><a href="2026-12-18-what-ai-changed-about-phishing.html">What AI changed about phishing was the price, not the writing</a></li><li><span>Risks and failures</span><a href="2026-12-08-shadow-ai-when-staff-use-ai-tools-the-organisation-has-not-approved.html">Shadow AI: when staff use AI tools the organisation has not approved</a></li></ul>
+    </div>
+    <aside class="card author" aria-label="About the author">
+      <h3>About the author</h3>
+      <p>Mostafa Ali has spent 22 years in technology leadership, and works on AI from three sides at once: inside a large organisation, across the table as an adviser, and against a standard as an auditor. He is an <b>ISO/IEC 42001:2023 Certified AI Lead Auditor</b>, and has advised government entities and regulated organisations on business strategy, enterprise PMO, digital transformation and AI. Clients are never named.</p>
+      <p><a href="../index.html">Read his profile</a> · <a href="../publications.html">All articles</a> · <a href="https://www.linkedin.com/in/mostafafali/" rel="noopener">LinkedIn</a> · <a href="https://x.com/MAliConsults" rel="noopener">X</a></p>
+    </aside>
+  </div>
+</section>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Opals Group Holdings LLC. All rights reserved.</div>
+    <div>maliconsults.com · A service of <a href="https://opals-group.com/" style="color:inherit">Opals Group Holdings LLC</a> · This site sets no cookies. Visits are counted anonymously.</div>
+  </div>
+</footer>
+
+<script data-goatcounter="https://maliconsults.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
