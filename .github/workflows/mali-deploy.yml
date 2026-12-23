@@ -1,0 +1,36 @@
+name: MALI deploy (on merge)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "insights/**"
+      - "publications.html"
+      - "feed.xml"
+      - "sitemap.xml"
+      - "index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Upload changed files to SiteGround
+        env:
+          MALI_SFTP_HOST: ${{ secrets.MALI_SFTP_HOST }}
+          MALI_SFTP_USER: ${{ secrets.MALI_SFTP_USER }}
+          MALI_SFTP_PASS: ${{ secrets.MALI_SFTP_PASS }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: python autopilot/deploy_ftps.py
