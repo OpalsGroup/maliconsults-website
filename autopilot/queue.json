@@ -1,11 +1,34 @@
 [
-  {"series_class": "s-mis", "topic": "The misconception that a successful AI pilot proves AI will work across the organisation. Why pilots succeed for reasons that do not scale (motivated volunteers, clean sample data, no integration), and what a leader should require before treating a pilot as evidence."},
-  {"series_class": "s-sec", "topic": "What a leader should actually ask a vendor who says their AI product is secure. Why 'is it secure' gets a useless answer, and the concrete questions about data handling, access, retention and sub-processors that separate real assurance from marketing."},
-  {"series_class": "s-uc", "topic": "A realistic first AI use case for a finance team, scoped honestly: drafting variance commentary from the numbers. Where it saves time, where a human must stay in the loop, and how to measure whether it actually helped."},
-  {"series_class": "s-risk", "topic": "When an AI system gives a wrong answer and no one is accountable: how organisations end up with decisions no human will own, and the governance that keeps a named person responsible for AI-assisted outputs."},
-  {"series_class": "s-mis", "topic": "'AI will replace the team' is the wrong frame for a leadership decision. Why framing AI as headcount reduction produces worse decisions than framing it as capacity, and what changes when you do."},
-  {"series_class": "s-life", "topic": "Using an AI assistant for research without being misled by confident wrong answers: a simple working method for checking what an assistant tells you, for people who are not technical."},
-  {"series_class": "s-uc", "topic": "AI for drafting board papers and briefing notes: where it genuinely helps a busy executive, where it must not be trusted, and the review step that keeps the final document defensible."},
-  {"series_class": "s-sec", "topic": "The standing permissions problem: every AI tool you connect holds a key into a system. How a leader can keep an inventory of what outside applications can reach, and why that list matters more than a list of approved tools."},
-  {"series_class": "s-mis", "topic": "'Our data is not ready for AI' is used to delay and to rush, often in the same organisation. What data readiness actually means for a specific use case, and how to avoid both a permanent delay and a premature launch."}
+  {
+    "series_class": "s-sec",
+    "topic": "What a leader should actually ask a vendor who says their AI product is secure. Why 'is it secure' gets a useless answer, and the concrete questions about data handling, access, retention and sub-processors that separate real assurance from marketing."
+  },
+  {
+    "series_class": "s-uc",
+    "topic": "A realistic first AI use case for a finance team, scoped honestly: drafting variance commentary from the numbers. Where it saves time, where a human must stay in the loop, and how to measure whether it actually helped."
+  },
+  {
+    "series_class": "s-risk",
+    "topic": "When an AI system gives a wrong answer and no one is accountable: how organisations end up with decisions no human will own, and the governance that keeps a named person responsible for AI-assisted outputs."
+  },
+  {
+    "series_class": "s-mis",
+    "topic": "'AI will replace the team' is the wrong frame for a leadership decision. Why framing AI as headcount reduction produces worse decisions than framing it as capacity, and what changes when you do."
+  },
+  {
+    "series_class": "s-life",
+    "topic": "Using an AI assistant for research without being misled by confident wrong answers: a simple working method for checking what an assistant tells you, for people who are not technical."
+  },
+  {
+    "series_class": "s-uc",
+    "topic": "AI for drafting board papers and briefing notes: where it genuinely helps a busy executive, where it must not be trusted, and the review step that keeps the final document defensible."
+  },
+  {
+    "series_class": "s-sec",
+    "topic": "The standing permissions problem: every AI tool you connect holds a key into a system. How a leader can keep an inventory of what outside applications can reach, and why that list matters more than a list of approved tools."
+  },
+  {
+    "series_class": "s-mis",
+    "topic": "'Our data is not ready for AI' is used to delay and to rush, often in the same organisation. What data readiness actually means for a specific use case, and how to avoid both a permanent delay and a premature launch."
+  }
 ]
